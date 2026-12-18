@@ -1,0 +1,255 @@
+{
+  "schema_version": 2,
+  "target": "QuaternaryQuarticSos",
+  "spec_module": "Challenge",
+  "spec_sha256": "e5966085631a3c1ed75bac9347a9957a6d2f9fdc0d7b356c5be3912c347c15c6",
+  "sources_sha256": "7748e326f6194184a726136822068a27540da8380f391e2c177d3f5928831c2f",
+  "discipline": "control-opt",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "external_hypotheses": [],
+  "open_problems": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "id": "C01",
+      "informal_statement": "Pasechnik's `q = a` conjecture (arXiv:1511.03473v4, Abstract and Section 1) is false: it is not true that for every triple of homogeneous real ternary forms a, b, c of degrees 2, 3, 4 such that f(u, x, y, z) = a u^2 + 2 b u + c is globally nonnegative on R^4, the product a * f is a sum of squares in R[u, x, y, z].",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos",
+      "lean_statement_sha256": "9bf9ce57eaab3344ec0a75048b3e94e3cf58d8d7d529588d15731a7782414fc7",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C02",
+      "id": "C02",
+      "informal_statement": "The explicit integer ternary forms (a_0, b_0, c_0) are homogeneous of degrees 2, 3, 4 respectively, and the quaternary quartic f_0(u, x, y, z) = a_0 u^2 + 2 b_0 u + c_0 is globally nonnegative on R^4.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg",
+      "lean_statement_sha256": "9d1062cedaef969b8278f20b4cdf40ef18da8a8cbc42888609838fab1c04497a",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C03",
+      "id": "C03",
+      "informal_statement": "The ternary sextic discriminant Delta_0 = a_0 c_0 - b_0^2 is not a sum of squares in R[x, y, z].",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_disc_not_sos",
+      "lean_statement_sha256": "4a2b4ee84b484d3a45b9f4696afd6e2f9f5e801fc445423f8e8e554c25e06b85",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C04",
+      "id": "C04",
+      "informal_statement": "Rank-2 Reduction Theorem: for a_0 = x^2 + y^2 and arbitrary ternary polynomials b, c in R[x, y, z], if a_0 * (a_0 u^2 + 2 b u + c) is a sum of squares in R[u, x, y, z], then the discriminant a_0 c - b^2 is a sum of squares in R[x, y, z].",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.rank2_reduction",
+      "lean_statement_sha256": "df86a5dcd65b9f2655d3098f9efe23f2079a12ee4a754e9a4622fbc57c7a021b",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "QuaternaryQuarticSos.Sanity.rank2_reduction_nonvacuous",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C05",
+      "id": "C05",
+      "informal_statement": "For the counterexample (a_0, b_0, c_0), the quaternary sextic a_0 * f_0 is not a sum of squares in R[u, x, y, z].",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_af_not_sos",
+      "lean_statement_sha256": "0c46e531bfbdc9c02c8f4c61aae6947dab3d18bd3d56d43dcb4089cbf6b9d34c",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C06",
+      "id": "C06",
+      "informal_statement": "The Motzkin-type ternary sextic `S_0(X, Y, Z) = (144/121) X^2 Z^4 + (75/44) X^4 Z^2 + Y^6 - 3 X^2 Y^2 Z^2` is not a sum of squares in `R[X, Y, Z]`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_S0_not_sos",
+      "lean_statement_sha256": "d725bf523abaf2b997a348ed63fa0a804f3b605aa0409a004c2cce05235beb65",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C07",
+      "id": "C07",
+      "informal_statement": "Change-of-variables identity between the discriminant `Delta_0 = a_0 c_0 - b_0^2` and `S_0`: `Delta_0(x, y, z) = 7744 * S_0(x, x + y/2, z)` and equivalently `7744 * S_0(X, Y, Z) = Delta_0(X, 2(Y - X), Z)` in `R[x, y, z]` (where `7744 = 88^2`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "lean_statement_sha256": "cee1ffea900b64cd786d44407e3659103fff98242702f763f41c8904eef3fd60",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C08",
+      "id": "C08",
+      "informal_statement": "For all real `X, Y, Z`, `S_0(X, Y, Z) >= 0`, with equality `S_0(X, Y, Z) = 0` if and only if `Y = 0` and `X * Z = 0`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.counterexample_S0_nonneg",
+      "lean_statement_sha256": "418a1ec90d0f599abe548b16404babbe715d6a8bc923ffdf2157e0369fadc95f",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "outside_lean_barrier": ""
+    },
+    {
+      "claim_id": "C09",
+      "id": "C09",
+      "informal_statement": "The Newton polytope lemma used in the written support argument holds for every finite family of real polynomials in finitely many variables. For P equal to the sum of their squares, every exponent in the support of any summand lies in half the Newton polytope of P.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "QuaternaryQuarticSos.newton_support_of_squares",
+      "lean_statement_sha256": "03e09387254b470f7c1f4bc0f6f847d50994215bf2fe7cf306311d8ec4e80502",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "QuaternaryQuarticSos.Sanity.newton_support_of_squares_nonvacuous",
+      "outside_lean_barrier": ""
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "QuaternaryQuarticSos.IsSumOfSquares",
+      "discipline": "control-opt",
+      "canonical_reference": "Sum-of-squares polynomials: P in R[x_1..x_n] is SOS iff P = sum_{i=1}^m g_i^2 for finitely many g_i in R[x_1..x_n] (M. Marshall, Positive Polynomials and Sums of Squares, Math. Surveys Monogr. 146, AMS 2008, Ch. 1; G. Blekherman, P. A. Parrilo, R. R. Thomas (eds.), Semidefinite Optimization and Convex Algebraic Geometry, SIAM 2013, Ch. 3).",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:35-36 / Defs.lean:34-35. Formal polynomial identity, m unbounded, m = 0 gives 0 (Sanity.isSumOfSquares_zero). For a homogeneous P of degree 2d any such representation consists of forms of degree d (proved privately in Basic.lean:248 homogeneous_of_sum_sq_eq), so on forms it coincides with the cone Sigma_{n,2d}. Indexing variables by Fin n is a naming convention, not a restriction. Positive/negative tests: isSumOfSquares_sq_X0, not_isSumOfSquares_neg_one, not_isSumOfSquares_X0, choi_lam_af_sos_sanity."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.embed3",
+      "discipline": "control-opt",
+      "canonical_reference": "Canonical inclusion of polynomial rings R[x,y,z] -> R[u,x,y,z] (the R-algebra map fixing coefficients and sending x,y,z to the variables of the same name); precise elementary definition, no literature reference needed.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:30-32: MvPolynomial.rename Fin.succ, sending ternary variables 0,1,2 to 1,2,3 and reserving X0 for u. Sanity.embed3_eval_cons shows evaluation at (u, q) equals evaluation of the ternary polynomial at q; embed3_X0_ne_X0_four is the negative test. No restriction."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.a₀",
+      "discipline": "control-opt",
+      "canonical_reference": "Explicit quadratic form a0(x,y,z) = x^2 + y^2 in R[x,y,z] (precise formula as given in the informal report).",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:39-40 equals the informal claim ledger. Rank 2 positive semidefinite. Tests a0_eval_unit_x, a0_eval_z_axis_zero, a0_ne_zero. No restriction."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.b₀",
+      "discipline": "control-opt",
+      "canonical_reference": "Explicit cubic form b0(x,y,z) = 121 x^3 - 22 x^2 y + 96 y z^2 in R[x,y,z] (precise formula).",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:43-45 equals the informal claim ledger. Subtraction is ring subtraction in MvPolynomial (Fin 3) R (static nat_truncating_sub flag is a false positive). Tests b0_eval_unit_x, b0_eval_z_axis_zero, b0_ne_zero. No restriction."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.c₀",
+      "discipline": "control-opt",
+      "canonical_reference": "Explicit quartic form c0(x,y,z) = 22385 x^4 + 17908 x^3 y + 7139 x^2 y^2 - 10032 x^2 z^2 + 1452 x y^3 + 121 y^4 + 9216 z^4 in R[x,y,z] (precise formula).",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:48-53 equals the informal claim ledger term for term. Ring subtraction. Tests c0_eval_unit_x, c0_eval_z_axis_pos, c0_eval_origin_zero, c0_ne_zero. No restriction."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.S₀",
+      "discipline": "control-opt",
+      "canonical_reference": "Motzkin-type ternary sextic; the Motzkin form X^4Y^2 + X^2Y^4 + Z^6 - 3X^2Y^2Z^2 is the classical nonnegative non-SOS form (T. S. Motzkin, The arithmetic-geometric inequality, in Inequalities (O. Shisha, ed.), Academic Press 1967, 205-224). S0 = (144/121) X^2 Z^4 + (75/44) X^4 Z^2 + Y^6 - 3 X^2 Y^2 Z^2 by precise formula.",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:56-59 equals the informal claim ledger and :67. (144/121 : R) and (75/44 : R) are real divisions with nonzero denominators; ring subtraction. S0 = Motzkin(X,Y,Z with roles permuted) + (23/121) X^2 Z^4 + (31/44) X^4 Z^2. Tests S0_eval_unit_y, S0_eval_unit_xz (= 1401/484, re-checked: 144/121 + 75/44 - 0 = 1401/484), S0_eval_zero_locus, S0_ne_zero. No restriction."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.exponentPoint",
+      "discipline": "control-opt",
+      "canonical_reference": "Exponent vector of a monomial viewed in R^sigma; Newton polytope New(P) = conv{alpha : coefficient of x^alpha in P nonzero}, and the half-Newton-polytope lemma New(h_k) subset (1/2) New(sum h_k^2) (B. Reznick, Extremal PSD forms with few terms, Duke Math. J. 45 (1978), 363-374, Theorem 1).",
+      "restrictions": [
+        "Index type sigma (and in the dependent theorem iota) lies in Lean universe 0 (Type)"
+      ],
+      "stated_in": [
+        "definition",
+        "theorem",
+        "project.description"
+      ],
+      "restriction_excerpts": [
+        "noncomputable def exponentPoint {σ : Type} (d : σ →₀ ℕ) : σ → ℝ :=",
+        "theorem newton_support_of_squares {σ ι : Type} [Fintype σ] [Fintype ι]",
+        "Its finite variable and summand index types lie in Lean universe 0."
+      ],
+      "fidelity": "exact",
+      "notes": "Challenge.lean:135-136: coordinatewise Nat.cast into sigma -> R. The only restriction is sigma : Type (universe 0), which is immaterial mathematically and disclosed. Tests exponentPoint_single, exponentPoint_off_diagonal."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "QuaternaryQuarticSos.S₀",
+      "kind": "division_operator",
+      "justification": "Challenge.lean:57-58: (144 / 121 : ℝ) and (75 / 44 : ℝ) are HDiv on Real with nonzero literal denominators, so they denote the exact rationals 144/121 and 75/44 used as scalar coefficients; no division-by-zero convention is triggered. Matches the informal claim ledger and :67; Sanity.S0_eval_unit_xz confirms the sum 1401/484."
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.S₀",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge.lean:59: the subtraction X1^6 - 3*X0^2*X1^2*X2^2 is in the commutative ring MvPolynomial (Fin 3) ℝ, which has additive inverses; no natural-number truncation occurs. Static-only flag (kernel did not flag it); false positive."
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.b₀",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge.lean:44: 121*X0^3 - 22*X0^2*X1 is ring subtraction in MvPolynomial (Fin 3) ℝ, giving the coefficient -22 on x^2 y exactly as in the informal claim ledger. Static-only false positive."
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.c₀",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge.lean:50: the term - 10032*X0^2*X2^2 is ring subtraction in MvPolynomial (Fin 3) ℝ, giving coefficient -10032 on x^2 z^2 exactly as in the informal claim ledger. Static-only false positive."
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "kind": "division_operator",
+      "justification": "Challenge.lean:120: (1 / 2 : ℝ) is real division with nonzero denominator, equal to one half, used as the scalar in the substitution x1 -> x0 + (1/2) x1, i.e. S0(x, x + y/2, z) as in the informal claim ledger. Inverse substitution 2*(X1 - X0) composes to the identity (proved at Basic.lean hψφ). Identity re-verified exactly in this audit."
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.rank2_reduction",
+      "kind": "nat_truncating_sub",
+      "justification": "Challenge.lean:100: a₀ * c - b ^ 2 is subtraction in the ring MvPolynomial (Fin 3) ℝ, i.e. the genuine discriminant a0 c - b^2 of the informal claim ledger; no truncation. Static-only false positive."
+    }
+  ],
+  "scope": {
+    "claims_total": 9,
+    "claims_exact_in_lean": 9,
+    "summary": "9 of 9 numbered claims (C01-C09) are exact in Lean; the 1 of 1 main claim (C01, refutation of the q = a single-multiplier SOS universal over homogeneous a,b,c of degrees 2,3,4 with f >= 0 on R^4) matches exactly. 7 of 7 reachable local definitions checked; 6 distinct flagged (declaration, kind) pairs signed off. Not formalized: The informal claim ledger Context 1 perturbation to full-rank a (non-claim context) and Blekherman's arbitrary-q question (explicitly excluded).",
+    "axiom_reports": 9,
+    "specification_definitions": 0,
+    "compared_theorems": 9,
+    "supporting": 0,
+    "note": "Verify.lean:16-24 contains 9 standalone #print axioms queries, one per compared theorem in comparator.json; axioms.out (sha256 a45b6056..., equal to receipt.axioms_stdout_sha256) reports only propext, Classical.choice, Quot.sound for all 9. No query targets a definition or a supporting lemma directly; the 7 definitions and their 14 auxiliary _proof_ terms (21 trusted-surface constants) and all private Basic.lean/Newton.lean lemmas are covered only transitively through the theorem queries. Sanity theorems' axioms are recorded in receipt.kernel_fidelity.sanity_theorems, not in Verify.lean. This auditor did not rebuild Lean; kernel status is taken from receipt.json (status PASS, full_kernel_build, spec_mismatches [])."
+  }
+}

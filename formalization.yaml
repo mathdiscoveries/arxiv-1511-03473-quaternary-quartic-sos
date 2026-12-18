@@ -1,0 +1,212 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
+  description: "This Lean 4 formalization gives an integer counterexample to the prescribed multiplier q = a in Pasechnik's arXiv:1511.03473v4. The quartic f_0 = a_0 u^2 + 2 b_0 u + c_0 with a_0 = x^2 + y^2 is nonnegative on R^4. A rational moment functional separates the discriminant a_0 c_0 - b_0^2 from sums of squares. A rank-two reduction then rules out a sum of squares for a_0 f_0. The Newton polytope lemma bounds summand supports. Its finite variable and summand index types lie in Lean universe 0. The question of an arbitrary quadratic multiplier lies outside this proof. In a Rutgers abstract of 10 November 2026, Pasechnik announced joint work with Nicholas Coleman on a disproof for q = a and a rank-two multiplier giving at most five squares. Both were in preparation. The abstract gives no example or proof for comparison. We claim no priority. All 9 of 9 compared theorems use only standard axioms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.AG", "math.OC"]
+  msc2020: ["14P10", "11E25", "90C22"]
+
+sources:
+  - title: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record and source claim ledger stating all 9 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "An efficient sum of squares nonnegativity certificate for quaternary quartic"
+    authors:
+      - "Dmitrii V. Pasechnik"
+    id: "https://arxiv.org/abs/1511.03473v4"
+    type: paper
+    location: "https://arxiv.org/abs/1511.03473v4"
+    relationship: other
+    author_endorsement: n/a
+    note: "arXiv:1511.03473v4 (submitted 11 Nov 2015; revised 18 Mar 2026) read in full (`q4.tex`): Abstract and Section 1 pose the conjecture that q = a always suffices (a f in Sigma_{4,6})."
+  - title: "Nonnegativity certificates on real algebraic surfaces"
+    authors:
+      - "Grigoriy Blekherman"
+      - "Rainer Sinn"
+      - "Gregory G. Smith"
+      - "Mauricio Velasco"
+    id: "https://arxiv.org/abs/2409.08834"
+    type: paper
+    location: "https://arxiv.org/abs/2409.08834"
+    relationship: other
+    author_endorsement: n/a
+    note: "Background (litsearch): arXiv:2409.08834 (2024), cited in Pasechnik v4 (`blekherman2024`); studies SOS multiplier degree bounds on real algebraic surfaces (introduction and Examples 5.6 and 5.9 read on arXiv:2409.08834)."
+
+  - title: "Sharp degree bounds for SOS nonnegativity certificates for 4-ary 4-ics"
+    authors:
+      - "Dmitrii V. Pasechnik"
+    id: "https://math.rutgers.edu/subscribe-to-events/eventdetail/23618/-/sharp-degree-bounds-for-sos-nonnegativity-certificates-for-4-ary-4-ics"
+    type: other
+    location: "https://math.rutgers.edu/subscribe-to-events/eventdetail/23618/-/sharp-degree-bounds-for-sos-nonnegativity-certificates-for-4-ary-4-ics"
+    relationship: other
+    author_endorsement: n/a
+    note: "Rutgers University Symmetric Functions & Probability Theory Seminar abstract (10 Nov 2026; accessed 15 Dec 2026): earlier public announcement by Pasechnik, joint with Nicholas Coleman, of a disproof of the general prescribed-multiplier q = a assertion and of a rank-two quadratic multiplier giving at most five squares in the unrestricted problem, both in preparation; abstract contains no example or proof."
+  - title: "Positive Gorenstein ideals"
+    authors:
+      - "Grigoriy Blekherman"
+    id: "https://arxiv.org/abs/1203.3775"
+    type: paper
+    location: "https://arxiv.org/abs/1203.3775"
+    relationship: other
+    author_endorsement: n/a
+    note: "Proc. Amer. Math. Soc. 143(1) (2015) 69-86, arXiv:1203.3775; asks whether a quadratic multiplier always suffices for nonnegative quartics (Question and Corollary 2.8); cited as background."
+  - title: "Nonnegative polynomials and sums of squares"
+    authors:
+      - "Grigoriy Blekherman"
+    id: "https://arxiv.org/abs/1010.3465"
+    type: paper
+    location: "https://arxiv.org/abs/1010.3465"
+    relationship: other
+    author_endorsement: n/a
+    note: "J. Amer. Math. Soc. 25(3) (2012) 617-635, arXiv:1010.3465; background on the gap between nonnegative forms and sums of squares (arXiv abstract checked)."
+  - title: "Extremal positive semidefinite forms"
+    authors:
+      - "Man-Duen Choi"
+      - "Tsit Yuen Lam"
+    id: "https://doi.org/10.1007/BF01360024"
+    type: paper
+    location: "https://doi.org/10.1007/BF01360024"
+    relationship: other
+    author_endorsement: n/a
+    note: "Math. Ann. 231(1) (1977) 1-18, doi:10.1007/BF01360024; pp. 1-3 including Proposition 2.1 read in journal scan; supplies the quartic Q discussed in Pasechnik v4 with rank-two a = y^2 + z^2."
+  - title: "Ueber die Darstellung definiter Formen als Summe von Formenquadraten"
+    authors:
+      - "David Hilbert"
+    id: "https://doi.org/10.1007/BF01443605"
+    type: paper
+    location: "https://doi.org/10.1007/BF01443605"
+    relationship: other
+    author_endorsement: n/a
+    note: "Math. Ann. 32(3) (1888) 342-350, doi:10.1007/BF01443605; pp. 342 and 350 read in journal scan; shows positive quaternary quartics need not be sums of squares."
+  - title: "Ueber ternaere definite Formen"
+    authors:
+      - "David Hilbert"
+    id: "https://doi.org/10.1007/BF02391990"
+    type: paper
+    location: "https://doi.org/10.1007/BF02391990"
+    relationship: other
+    author_endorsement: n/a
+    note: "Acta Math. 17 (1893) 169-197, doi:10.1007/BF02391990; pp. 169 and 196-197 read in scanned article; every nonnegative ternary form admits a multiplier (quadratic for ternary sextics)."
+  - title: "Extremal PSD forms with few terms"
+    authors:
+      - "Bruce Reznick"
+    id: "https://doi.org/10.1215/S0012-7094-78-04519-2"
+    type: paper
+    location: "https://doi.org/10.1215/S0012-7094-78-04519-2"
+    relationship: other
+    author_endorsement: n/a
+    note: "Duke Math. J. 45 (1978), no. 2, 363-374. The Newton polytope bound for summands of a sum of squares is Theorem 1 as cited by P. A. Parrilo, MIT 6.972, Lecture 10 (14 March 2006), section 4.2, Theorem 7, p. 10-4 (https://ocw.mit.edu/courses/6-972-algebraic-techniques-and-semidefinite-optimization-spring-2006/a4337243b7dfbd98173565dfca7d6ce9_lecture_10.pdf#page=4). We checked that passage and the journal metadata. The 1978 article itself remains unread. Newton.lean proves the bound directly."
+  - title: "On the absence of uniform denominators in Hilbert's 17th problem"
+    authors:
+      - "Bruce Reznick"
+    id: "https://doi.org/10.1090/S0002-9939-05-07879-2"
+    type: paper
+    location: "https://arxiv.org/abs/math/0306163"
+    relationship: other
+    author_endorsement: n/a
+    note: "Proc. Amer. Math. Soc. 133 (2005), doi:10.1090/S0002-9939-05-07879-2, arXiv:math/0306163; Theorem 1: whenever nonnegative non-SOS forms exist in the given number of variables and degree, no single nonzero form h makes hp a sum of squares for every nonnegative p of that degree."
+  - title: "On the bad points of positive semidefinite polynomials"
+    authors:
+      - "Olivier Benoist"
+    id: "https://doi.org/10.1007/s00209-021-02804-9"
+    type: paper
+    location: "https://arxiv.org/abs/2103.16134"
+    relationship: other
+    author_endorsement: n/a
+    note: "Math. Z., doi:10.1007/s00209-021-02804-9, arXiv:2103.16134; nonnegative quartics in three affine variables have no bad points (Theorem 2.4 on p. 6 of the arXiv PDF, including the local ring formulation)."
+  - title: "A convex polynomial that is not sos-convex"
+    authors:
+      - "Amir Ali Ahmadi"
+      - "Pablo A. Parrilo"
+    id: "https://arxiv.org/abs/0903.1287"
+    type: paper
+    location: "https://arxiv.org/abs/0903.1287"
+    relationship: other
+    author_endorsement: n/a
+    note: "arXiv:0903.1287 (2009), full text of v1 read for Example 2.1 (pp. 3-4), displaying Motzkin's form; cited for that display."
+  - title: "Initial Steps in the Classification of Maximal Mediated Sets"
+    authors:
+      - "Jacob Hartzer"
+      - "Olivia Röhrig"
+      - "Timo de Wolff"
+      - "Oğuzhan Yürük"
+    id: "https://arxiv.org/abs/1910.00502"
+    type: paper
+    location: "https://arxiv.org/abs/1910.00502"
+    relationship: other
+    author_endorsement: n/a
+    note: "arXiv:1910.00502v2, pp. 2–3. Background on the Motzkin support and the mediated-set criterion. The Lean proof of nonmembership uses a separating functional."
+
+related_formalizations: []
+
+status:
+  scope: "Provides an explicit integer-coefficient counterexample (a_0, b_0, c_0) with a_0 = x^2 + y^2 and pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) proof against the prescribed-multiplier q = a conjecture of Pasechnik (arXiv:1511.03473v4, March 2026); does not address the arbitrary-multiplier question, and notes Pasechnik's earlier 10 Nov 2026 Rutgers seminar announcement (joint with Nicholas Coleman, in preparation, no example or proof in abstract). All 9 compared declarations in Challenge.lean / Solution.lean / comparator.json are proved with zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), zero native_decide, and standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems"
+      models: []
+      tool_setup: "AI systems constructed the counterexample, the moment functional and the rank-two reduction. The original formalization covers these results. A second contribution formalizes the Newton polytope lemma in QuaternaryQuarticSos/Newton.lean and extends the specification and tests. The Lean kernel checked the proofs with Lean 4 and Mathlib v4.35.0. The human maintainer operated the workflow and curated the repository. The private records identify the models. Specific AI model names and versions are omitted from the reader export."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Cloud and local Lean builds"
+    - method: agent
+      framework: "AI systems (statement-fidelity audit)"
+      models: []
+      tool_setup: "The checking systems translated the frozen Lean statements into English and compared them against the mathematical claims. The reader export includes the claim comparisons in QuaternaryQuarticSos/fidelity.json. Model identities and session details are omitted from that export."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local sandboxed seats"
+  spend_usd: "not tracked"
+  notes: "The human operator curated the repository. AI systems performed discovery, formalization and independent statement checks. The Lean 4 kernel checked the proofs. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "Ternary forms in R[x, y, z] are represented as MvPolynomial (Fin 3) R and embedded into R[u, x, y, z] = MvPolynomial (Fin 4) R via embed3 := MvPolynomial.rename Fin.succ (variable 0 is u; variables 1, 2, 3 are x, y, z). Global nonnegativity is stated pointwise over all p : Fin 4 -> R, and sum-of-squares membership is stated directly as existence of a finite family g : Fin m -> MvPolynomial (Fin n) R with P = sum_i (g i)^2. The explicit counterexample (a_0, b_0, c_0) has rank-2 a_0 = x^2 + y^2, which is within the explicit scope of arXiv:1511.03473v4 (Section 1, Section 3.1, and Section 4.1). In the Newton polytope lemma, exponentPoint casts each natural coordinate to a real number. Doubling the exponent before testing membership in the convex hull expresses membership in the half-scaled Newton polytope."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "QuaternaryQuarticSos/Verify.lean queries the axioms of all 9 of 9 compared theorems. QuaternaryQuarticSos/Sanity.lean contains 30 separate calibration checks. The proofs and Solution.lean use zero sorry, zero native_decide and only the standard axioms. Challenge.lean contains 9 intentional specification placeholders. The automated statement-fidelity assessment compared all 9 formal theorem statements against the informal mathematical claims. QuaternaryQuarticSos/fidelity.json records the 9 exact matches, the checks on the 7 definitions and the assessment of 6 flagged operations. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "QuaternaryQuarticSos"
+  theorems:
+    - name: "not_quaternary_quartic_single_multiplier_sos"
+      informal: "Pasechnik's q = a conjecture (arXiv:1511.03473v4) is false: not every globally nonnegative quaternary quartic f = a u^2 + 2 b u + c has a * f a sum of squares."
+    - name: "counterexample_homogeneous_and_nonneg"
+      informal: "The explicit integer triple (a_0, b_0, c_0) has homogeneous degrees (2, 3, 4) and f_0 = a_0 u^2 + 2 b_0 u + c_0 >= 0 on R^4."
+    - name: "counterexample_disc_not_sos"
+      informal: "The ternary sextic discriminant Delta_0 = a_0 c_0 - b_0^2 is not a sum of squares in R[x, y, z]."
+    - name: "rank2_reduction"
+      informal: "Rank-2 Reduction Theorem: for a_0 = x^2 + y^2 and any b, c in R[x, y, z], a_0 (a_0 u^2 + 2 b u + c) SOS implies a_0 c - b^2 SOS."
+    - name: "counterexample_af_not_sos"
+      informal: "For (a_0, b_0, c_0), the quaternary sextic a_0 * f_0 is not a sum of squares in R[u, x, y, z]."
+    - name: "counterexample_S0_not_sos"
+      informal: "The Motzkin-type ternary sextic S_0(X, Y, Z) = (144/121) X^2 Z^4 + (75/44) X^4 Z^2 + Y^6 - 3 X^2 Y^2 Z^2 is not a sum of squares in R[X, Y, Z]."
+    - name: "counterexample_disc_change_of_vars"
+      informal: "Change-of-variables identity between Delta_0 = a_0 c_0 - b_0^2 and S_0: Delta_0(x, y, z) = 7744 S_0(x, x + y/2, z) and equivalently 7744 S_0(X, Y, Z) = Delta_0(X, 2(Y - X), Z) in R[x, y, z]."
+    - name: "counterexample_S0_nonneg"
+      informal: "For all real (X, Y, Z), S_0(X, Y, Z) >= 0, with equality S_0(X, Y, Z) = 0 if and only if Y = 0 and X * Z = 0."
+    - name: "newton_support_of_squares"
+      informal: "For every finite family of real polynomials in finitely many variables, twice any exponent in a summand's support lies in the convex hull of the support of the sum of their squares."

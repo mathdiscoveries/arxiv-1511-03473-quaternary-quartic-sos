@@ -1,0 +1,149 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.IsSumOfSquares",
+      "type": "{n : ℕ} → MvPolynomial (Fin n) ℝ → Prop",
+      "value": "fun {n : ℕ} (P : MvPolynomial (Fin n) ℝ) => ∃ (m : ℕ) (g : Fin m → MvPolynomial (Fin n) ℝ), P = ∑ i : Fin m, g i ^ 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "QuaternaryQuarticSos.S₀.eq_1",
+          "statement": "QuaternaryQuarticSos.S₀ = (144 / 121) • (MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 4) + (75 / 44) • (MvPolynomial.X 0 ^ 4 * MvPolynomial.X 2 ^ 2) + MvPolynomial.X 1 ^ 6 - 3 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 * MvPolynomial.X 2 ^ 2"
+        }
+      ],
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.S₀",
+      "type": "MvPolynomial (Fin 3) ℝ",
+      "value": "(144 / 121) • (MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 4) +\n      (75 / 44) • (MvPolynomial.X 0 ^ 4 * MvPolynomial.X 2 ^ 2) +\n    MvPolynomial.X 1 ^ 6 -\n  3 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 * MvPolynomial.X 2 ^ 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "QuaternaryQuarticSos.a₀.eq_1",
+          "statement": "QuaternaryQuarticSos.a₀ = MvPolynomial.X 0 ^ 2 + MvPolynomial.X 1 ^ 2"
+        }
+      ],
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.a₀",
+      "type": "MvPolynomial (Fin 3) ℝ",
+      "value": "MvPolynomial.X 0 ^ 2 + MvPolynomial.X 1 ^ 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "QuaternaryQuarticSos.b₀.eq_1",
+          "statement": "QuaternaryQuarticSos.b₀ = 121 * MvPolynomial.X 0 ^ 3 - 22 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 + 96 * MvPolynomial.X 1 * MvPolynomial.X 2 ^ 2"
+        }
+      ],
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.b₀",
+      "type": "MvPolynomial (Fin 3) ℝ",
+      "value": "121 * MvPolynomial.X 0 ^ 3 - 22 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 + 96 * MvPolynomial.X 1 * MvPolynomial.X 2 ^ 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "QuaternaryQuarticSos.c₀.eq_1",
+          "statement": "QuaternaryQuarticSos.c₀ = 22385 * MvPolynomial.X 0 ^ 4 + 17908 * MvPolynomial.X 0 ^ 3 * MvPolynomial.X 1 + 7139 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 - 10032 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 2 + 1452 * MvPolynomial.X 0 * MvPolynomial.X 1 ^ 3 + 121 * MvPolynomial.X 1 ^ 4 + 9216 * MvPolynomial.X 2 ^ 4"
+        }
+      ],
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.c₀",
+      "type": "MvPolynomial (Fin 3) ℝ",
+      "value": "22385 * MvPolynomial.X 0 ^ 4 + 17908 * MvPolynomial.X 0 ^ 3 * MvPolynomial.X 1 +\n          7139 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 -\n        10032 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 2 +\n      1452 * MvPolynomial.X 0 * MvPolynomial.X 1 ^ 3 +\n    121 * MvPolynomial.X 1 ^ 4 +\n  9216 * MvPolynomial.X 2 ^ 4"
+    },
+    {
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.embed3",
+      "type": "MvPolynomial (Fin 3) ℝ →ₐ[ℝ] MvPolynomial (Fin 4) ℝ",
+      "value": "MvPolynomial.rename Fin.succ"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "QuaternaryQuarticSos.exponentPoint",
+      "type": "{σ : Type} → (σ →₀ ℕ) → σ → ℝ",
+      "value": "fun {σ : Type} (d : σ →₀ ℕ) (j : σ) => ↑(d j)",
+      "value_typed": "fun {σ : Type} (d : σ →₀ ℕ) (j : σ) => (↑((d : σ → ℕ) j) : ℝ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "QuaternaryQuarticSos.S₀",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "QuaternaryQuarticSos.counterexample_S0_nonneg",
+      "statement": "∀ (p : Fin 3 → ℝ), 0 ≤ (MvPolynomial.eval p) QuaternaryQuarticSos.S₀ ∧ ((MvPolynomial.eval p) QuaternaryQuarticSos.S₀ = 0 ↔ p 1 = 0 ∧ p 0 * p 2 = 0)",
+      "statement_sha256": "418a1ec90d0f599abe548b16404babbe715d6a8bc923ffdf2157e0369fadc95f",
+      "statement_typed": "∀ (p : Fin 3 → ℝ), 0 ≤ (MvPolynomial.eval p : MvPolynomial (Fin 3) ℝ → ℝ) QuaternaryQuarticSos.S₀ ∧ ((MvPolynomial.eval p : MvPolynomial (Fin 3) ℝ → ℝ) QuaternaryQuarticSos.S₀ = 0 ↔ p 1 = 0 ∧ p 0 * p 2 = 0)"
+    },
+    {
+      "name": "QuaternaryQuarticSos.counterexample_S0_not_sos",
+      "statement": "¬QuaternaryQuarticSos.IsSumOfSquares QuaternaryQuarticSos.S₀",
+      "statement_sha256": "d725bf523abaf2b997a348ed63fa0a804f3b605aa0409a004c2cce05235beb65"
+    },
+    {
+      "name": "QuaternaryQuarticSos.counterexample_af_not_sos",
+      "statement": "¬QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀))",
+      "statement_sha256": "0c46e531bfbdc9c02c8f4c61aae6947dab3d18bd3d56d43dcb4089cbf6b9d34c",
+      "statement_typed": "¬QuaternaryQuarticSos.IsSumOfSquares ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.a₀ * ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.c₀))"
+    },
+    {
+      "name": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "statement": "QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2 = 7744 * (MvPolynomial.aeval ![MvPolynomial.X 0, MvPolynomial.X 0 + (1 / 2) • MvPolynomial.X 1, MvPolynomial.X 2]) QuaternaryQuarticSos.S₀ ∧ 7744 * QuaternaryQuarticSos.S₀ = (MvPolynomial.aeval ![MvPolynomial.X 0, 2 * (MvPolynomial.X 1 - MvPolynomial.X 0), MvPolynomial.X 2]) (QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2)",
+      "statement_sha256": "cee1ffea900b64cd786d44407e3659103fff98242702f763f41c8904eef3fd60",
+      "statement_typed": "QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2 = 7744 * (MvPolynomial.aeval ![MvPolynomial.X 0, MvPolynomial.X 0 + (1 / 2) • MvPolynomial.X 1, MvPolynomial.X 2] : MvPolynomial (Fin (Nat.succ 0).succ.succ) ℝ → MvPolynomial (Fin 3) ℝ) QuaternaryQuarticSos.S₀ ∧ 7744 * QuaternaryQuarticSos.S₀ = (MvPolynomial.aeval ![MvPolynomial.X 0, 2 * (MvPolynomial.X 1 - MvPolynomial.X 0), MvPolynomial.X 2] : MvPolynomial (Fin (Nat.succ 0).succ.succ) ℝ → MvPolynomial (Fin 3) ℝ) (QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2)"
+    },
+    {
+      "name": "QuaternaryQuarticSos.counterexample_disc_not_sos",
+      "statement": "¬QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2)",
+      "statement_sha256": "4a2b4ee84b484d3a45b9f4696afd6e2f9f5e801fc445423f8e8e554c25e06b85"
+    },
+    {
+      "name": "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg",
+      "statement": "QuaternaryQuarticSos.a₀.IsHomogeneous 2 ∧ QuaternaryQuarticSos.b₀.IsHomogeneous 3 ∧ QuaternaryQuarticSos.c₀.IsHomogeneous 4 ∧ ∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p) (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀)",
+      "statement_sha256": "9d1062cedaef969b8278f20b4cdf40ef18da8a8cbc42888609838fab1c04497a",
+      "statement_typed": "QuaternaryQuarticSos.a₀.IsHomogeneous 2 ∧ QuaternaryQuarticSos.b₀.IsHomogeneous 3 ∧ QuaternaryQuarticSos.c₀.IsHomogeneous 4 ∧ ∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p : MvPolynomial (Fin 4) ℝ → ℝ) ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.c₀)"
+    },
+    {
+      "name": "QuaternaryQuarticSos.newton_support_of_squares",
+      "statement": "∀ {σ ι : Type} [Fintype σ] [inst : Fintype ι] (g : ι → MvPolynomial σ ℝ) (i : ι), ∀ d ∈ (g i).support, QuaternaryQuarticSos.exponentPoint (d + d) ∈ (convexHull ℝ) (QuaternaryQuarticSos.exponentPoint '' ↑(∑ j : ι, g j ^ 2).support)",
+      "statement_sha256": "03e09387254b470f7c1f4bc0f6f847d50994215bf2fe7cf306311d8ec4e80502",
+      "statement_typed": "∀ {σ ι : Type} [Fintype σ] [inst : Fintype ι] (g : ι → MvPolynomial σ ℝ) (i : ι), ∀ d ∈ (g i).support, QuaternaryQuarticSos.exponentPoint (d + d) ∈ (convexHull ℝ : Set (σ → ℝ) → Set (σ → ℝ)) (QuaternaryQuarticSos.exponentPoint '' (↑(∑ j : ι, g j ^ 2).support : Set (σ →₀ ℕ)))"
+    },
+    {
+      "name": "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos",
+      "statement": "¬∀ (a b c : MvPolynomial (Fin 3) ℝ), a.IsHomogeneous 2 → b.IsHomogeneous 3 → c.IsHomogeneous 4 → (∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p) (QuaternaryQuarticSos.embed3 a * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c)) → QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 a * (QuaternaryQuarticSos.embed3 a * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c))",
+      "statement_sha256": "9bf9ce57eaab3344ec0a75048b3e94e3cf58d8d7d529588d15731a7782414fc7",
+      "statement_typed": "¬∀ (a b c : MvPolynomial (Fin 3) ℝ), a.IsHomogeneous 2 → b.IsHomogeneous 3 → c.IsHomogeneous 4 → (∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p : MvPolynomial (Fin 4) ℝ → ℝ) ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) a * MvPolynomial.X 0 ^ 2 + 2 * (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) b * MvPolynomial.X 0 + (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) c)) → QuaternaryQuarticSos.IsSumOfSquares ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) a * ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) a * MvPolynomial.X 0 ^ 2 + 2 * (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) b * MvPolynomial.X 0 + (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) c))"
+    },
+    {
+      "name": "QuaternaryQuarticSos.rank2_reduction",
+      "statement": "∀ (b c : MvPolynomial (Fin 3) ℝ), QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c)) → QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.a₀ * c - b ^ 2)",
+      "statement_sha256": "df86a5dcd65b9f2655d3098f9efe23f2079a12ee4a754e9a4622fbc57c7a021b",
+      "statement_typed": "∀ (b c : MvPolynomial (Fin 3) ℝ), QuaternaryQuarticSos.IsSumOfSquares ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.a₀ * ((QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) b * MvPolynomial.X 0 + (QuaternaryQuarticSos.embed3 : MvPolynomial (Fin 3) ℝ → MvPolynomial (Fin 4) ℝ) c)) → QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.a₀ * c - b ^ 2)"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "QuaternaryQuarticSos: Explicit Integer Witness and Pure-Kernel Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)",
+  "upload_type": "software",
+  "description": "This Lean 4 formalization gives an integer counterexample to the prescribed multiplier q = a in Pasechnik's arXiv:1511.03473v4. The quartic f_0 = a_0 u^2 + 2 b_0 u + c_0 with a_0 = x^2 + y^2 is nonnegative on R^4. A rational moment functional separates the discriminant a_0 c_0 - b_0^2 from sums of squares. A rank-two reduction then rules out a sum of squares for a_0 f_0. The Newton polytope lemma bounds summand supports. Its finite variable and summand index types lie in Lean universe 0. The question of an arbitrary quadratic multiplier lies outside this proof. In a Rutgers abstract of 10 November 2026, Pasechnik announced joint work with Nicholas Coleman on a disproof for q = a and a rank-two multiplier giving at most five squares. Both were in preparation. The abstract gives no example or proof for comparison. We claim no priority. All 9 of 9 compared theorems use only standard axioms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "real algebraic geometry",
+    "sum of squares",
+    "quaternary quartic",
+    "Hilbert's 17th problem",
+    "Motzkin polynomial"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1511.03473v4",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://math.rutgers.edu/subscribe-to-events/eventdetail/23618/-/sharp-degree-bounds-for-sos-nonnegativity-certificates-for-4-ary-4-ics",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2409.08834",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1203.3775",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1010.3465",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/BF01360024",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01443605",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02391990",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1215/S0012-7094-78-04519-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9939-05-07879-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0306163",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s00209-021-02804-9",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2103.16134",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/0903.1287",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "QuaternaryQuarticSos/fidelity.json",
+      "source_sha256": "87aa3247197ce15b1cd05cbf287cf2fb16838481c956d30c5bea728763d56e40",
+      "source_lines": 315,
+      "reader_sha256": "ee67c9c4b4d018d7a639fc109c4e0a723248ee7248b6f1fc68edd27f746b96f3",
+      "reader_lines": 255,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "QuaternaryQuarticSos/receipt.json",
+      "source_sha256": "e9fdb6f917c1bf8d7e624ca3dd0576f514de8c31d20dc62c75b576a2ef56efb0",
+      "source_lines": 1168,
+      "reader_sha256": "9ce0340d07eff1583af8643f731e05a65afdb96a8d6436d982b78bc6e48f290c",
+      "reader_lines": 1010,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "13f53b59b67d119f5fbc5667f4104d90b1208c8ea571c40b176b33ea55350250",
+      "source_lines": 199,
+      "reader_sha256": "20aa932a5d4fe4dac37ceac4b233f3b03056c8ad5c77144214e3c46c0558a479",
+      "reader_lines": 201,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "Solution.lean",
+      "source_sha256": "5ab046dd6dc34c32cc9cd742a0b3c775334945c1ef2f614be7f918164179633c",
+      "source_lines": 24,
+      "reader_sha256": "5ab046dd6dc34c32cc9cd742a0b3c775334945c1ef2f614be7f918164179633c",
+      "reader_lines": 24,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3508f7a47ad223f0a1ec42e4931ce329ae6a99b4630d98026619f6ed1e57d9a7",
+      "dossier_code_sha256": "1e8344f76dec8cc330fbac910c3c6ef80d618dc957396df09c8d93ed3a11c10b",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "1f8010a45d888b401c08e3fc14ad84f4a87e189cb4245103755331724bff5089",
+      "source_lines": 212,
+      "reader_sha256": "9044ab77e2ebba62d2c9caf98f51088ea1e25d1c8543b2894d48448b2ae8e6fe",
+      "reader_lines": 212,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "source_lines": 117,
+      "reader_sha256": "13935de9d036d2baf99f058f86500fc05f94f9e5800a213c6e3f8b57b88c3788",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

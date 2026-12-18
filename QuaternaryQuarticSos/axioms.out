@@ -1,0 +1,11 @@
+'QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.counterexample_disc_not_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.rank2_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.counterexample_af_not_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.counterexample_S0_not_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.counterexample_disc_change_of_vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.counterexample_S0_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuaternaryQuarticSos.newton_support_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]

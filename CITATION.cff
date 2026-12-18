@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it as below."
+title: "QuaternaryQuarticSos: An Explicit Counterexample to the Prescribed Multiplier q = a (arXiv:1511.03473v4)"
+type: software
+authors:
+  - family-names: Hughes
+    given-names: Tyler B.
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: Apache-2.0
+url: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+abstract: >-
+  Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization disproving
+  Dmitrii V. Pasechnik's q = a conjecture (arXiv:1511.03473v4, Abstract and
+  Section 1), which conjectured that for every globally nonnegative real
+  quaternary quartic f(u, x, y, z) = a u^2 + 2 b u + c with homogeneous
+  ternary forms a, b, c of degrees 2, 3, 4, the product a * f is a sum of
+  squares in R[u, x, y, z]. A rational moment functional and a rank-two
+  reduction certify the obstruction for an explicit integer example.
+  A separate theorem places the exponents of the summands in half the
+  Newton polytope of a sum of squares. Solution.lean exposes all 9 of 9
+  compared theorems. The proofs use only the standard axioms propext,
+  Classical.choice and Quot.sound. In a Rutgers abstract of 10 November
+  2026, Pasechnik announced joint work with Nicholas Coleman on a disproof
+  for q = a and a rank-two multiplier giving at most five squares.
+  The two results were in preparation. The abstract provides no example
+  or proof to compare with this witness. No priority is claimed.
+  Generated and checked by AI systems.
+  No human mathematician has yet refereed the proof.

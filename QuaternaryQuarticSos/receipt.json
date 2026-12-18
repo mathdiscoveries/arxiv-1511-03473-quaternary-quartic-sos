@@ -1,0 +1,1010 @@
+{
+  "status": "PASS",
+  "verify_file": "QuaternaryQuarticSos/Verify.lean",
+  "declarations_verified": 9,
+  "axioms_stdout_sha256": "a45b6056394bc6a590ae14197a43446f5d59d1b3a547ac6ac0c81553f293251e",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "division_operator",
+      "declaration": "QuaternaryQuarticSos.S₀",
+      "snippet": "(144 / 121 : ℝ) • (MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 4) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "nat_truncating_sub",
+      "declaration": "QuaternaryQuarticSos.S₀",
+      "snippet": "MvPolynomial.X 1 ^ 6 - 3 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 * MvPolynomial.X 2 ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 44,
+      "kind": "nat_truncating_sub",
+      "declaration": "QuaternaryQuarticSos.b₀",
+      "snippet": "121 * MvPolynomial.X 0 ^ 3 - 22 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 +",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 120,
+      "kind": "division_operator",
+      "declaration": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "snippet": "![MvPolynomial.X 0, MvPolynomial.X 0 + (1 / 2 : ℝ) • MvPolynomial.X 1,",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "nat_truncating_sub",
+      "declaration": "QuaternaryQuarticSos.c₀",
+      "snippet": "7139 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1 ^ 2 -",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 100,
+      "kind": "nat_truncating_sub",
+      "declaration": "QuaternaryQuarticSos.rank2_reduction",
+      "snippet": "IsSumOfSquares (a₀ * c - b ^ 2)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": "Not   (∀ (a b c : MvPolynomial (Fin 3) Real),     a.IsHomogeneous 2 →       b.IsHomogeneous 3 →         c.IsHomogeneous 4 →           (∀ (p : Fin 4 → Real),               Real.instLE.le 0                 (RingHom.instFunLike.coe (MvPolynomial.eval p)                   (instHAdd.hAdd                     (instHAdd.hAdd                       (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 a)                         (instHPow.hPow (MvPolynomial.X 0) 2))                       (instHMul.hMul (instHMul.hMul 2 (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 b))                         (MvPolynomial.X 0)))                     (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 c)))) →             QuaternaryQuarticSos.IsSumOfSquares               (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 a)                 (instHAdd.hAdd                   (instHAdd.hAdd                     (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 a)                       (instHPow.hPow (MvPolynomial.X 0) 2))                     (instHMul.hMul (instHMul.hMul 2 (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 b))                       (MvPolynomial.X 0)))                   (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 c))))",
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": "And (QuaternaryQuarticSos.a₀.IsHomogeneous 2)   (And (QuaternaryQuarticSos.b₀.IsHomogeneous 3)     (And (QuaternaryQuarticSos.c₀.IsHomogeneous 4)       (∀ (p : Fin 4 → Real),         Real.instLE.le 0           (RingHom.instFunLike.coe (MvPolynomial.eval p)             (instHAdd.hAdd               (instHAdd.hAdd                 (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀)                   (instHPow.hPow (MvPolynomial.X 0) 2))                 (instHMul.hMul                   (instHMul.hMul 2 (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀))                   (MvPolynomial.X 0)))               (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀))))))",
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": "Not   (QuaternaryQuarticSos.IsSumOfSquares     (instHSub.hSub (instHMul.hMul QuaternaryQuarticSos.a₀ QuaternaryQuarticSos.c₀)       (instHPow.hPow QuaternaryQuarticSos.b₀ 2)))",
+      "QuaternaryQuarticSos.rank2_reduction": "∀ (b c : MvPolynomial (Fin 3) Real),   QuaternaryQuarticSos.IsSumOfSquares       (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀)         (instHAdd.hAdd           (instHAdd.hAdd             (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀)               (instHPow.hPow (MvPolynomial.X 0) 2))             (instHMul.hMul (instHMul.hMul 2 (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 b)) (MvPolynomial.X 0)))           (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 c))) →     QuaternaryQuarticSos.IsSumOfSquares (instHSub.hSub (instHMul.hMul QuaternaryQuarticSos.a₀ c) (instHPow.hPow b 2))",
+      "QuaternaryQuarticSos.counterexample_af_not_sos": "Not   (QuaternaryQuarticSos.IsSumOfSquares     (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀)       (instHAdd.hAdd         (instHAdd.hAdd           (instHMul.hMul (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀)             (instHPow.hPow (MvPolynomial.X 0) 2))           (instHMul.hMul (instHMul.hMul 2 (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀))             (MvPolynomial.X 0)))         (AlgHom.funLike.coe QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀))))",
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": "Not (QuaternaryQuarticSos.IsSumOfSquares QuaternaryQuarticSos.S₀)",
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": "And   (Eq     (instHSub.hSub (instHMul.hMul QuaternaryQuarticSos.a₀ QuaternaryQuarticSos.c₀)       (instHPow.hPow QuaternaryQuarticSos.b₀ 2))     (instHMul.hMul 7744       (AlgHom.funLike.coe         (MvPolynomial.aeval           (Matrix.vecCons (MvPolynomial.X 0)             (Matrix.vecCons (instHAdd.hAdd (MvPolynomial.X 0) (instHSMul.hSMul (1 / 2) (MvPolynomial.X 1)))               (Matrix.vecCons (MvPolynomial.X 2) Matrix.vecEmpty))))         QuaternaryQuarticSos.S₀)))   (Eq (instHMul.hMul 7744 QuaternaryQuarticSos.S₀)     (AlgHom.funLike.coe       (MvPolynomial.aeval         (Matrix.vecCons (MvPolynomial.X 0)           (Matrix.vecCons (instHMul.hMul 2 (instHSub.hSub (MvPolynomial.X 1) (MvPolynomial.X 0)))             (Matrix.vecCons (MvPolynomial.X 2) Matrix.vecEmpty))))       (instHSub.hSub (instHMul.hMul QuaternaryQuarticSos.a₀ QuaternaryQuarticSos.c₀)         (instHPow.hPow QuaternaryQuarticSos.b₀ 2))))",
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": "∀ (p : Fin 3 → Real),   And (Real.instLE.le 0 (RingHom.instFunLike.coe (MvPolynomial.eval p) QuaternaryQuarticSos.S₀))     (Iff (Eq (RingHom.instFunLike.coe (MvPolynomial.eval p) QuaternaryQuarticSos.S₀) 0)       (And (Eq (p 1) 0) (Eq (instHMul.hMul (p 0) (p 2)) 0)))",
+      "QuaternaryQuarticSos.newton_support_of_squares": "∀ {σ ι : Type} [Fintype σ] [inst : Fintype ι] (g : ι → MvPolynomial σ Real) (i : ι) (d : Finsupp σ Nat),   SetLike.instMembership.mem (g i).support d →     Set.instMembership.mem       ((ClosureOperator.instFunLike (Set (σ → Real))).coe (convexHull Real)         (Set.image QuaternaryQuarticSos.exponentPoint           (Finset.instSetLike.coe (Finset.univ.sum fun j => instHPow.hPow (g j) 2).support)))       (QuaternaryQuarticSos.exponentPoint (instHAdd.hAdd d d))"
+    },
+    "verify_axiom_queries_count": 9,
+    "trusted_definition_surface": [
+      "QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.S₀ (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.S₀._proof_1 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.S₀._proof_2 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.S₀._proof_3 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.S₀._proof_4 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.a₀ (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.a₀._proof_1 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.b₀ (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.b₀._proof_1 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.b₀._proof_2 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.b₀._proof_3 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀ (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_1 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_2 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_3 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_4 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_5 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.c₀._proof_6 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.embed3 (QuaternaryQuarticSos.Defs)",
+      "QuaternaryQuarticSos.exponentPoint (QuaternaryQuarticSos.Defs)"
+    ],
+    "custom_definition_count": 21,
+    "spec_comparator_checked": 16,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 7,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": "¬∀ (a b c : MvPolynomial (Fin 3) ℝ), a.IsHomogeneous 2 → b.IsHomogeneous 3 → c.IsHomogeneous 4 → (∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p) (QuaternaryQuarticSos.embed3 a * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c)) → QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 a * (QuaternaryQuarticSos.embed3 a * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c))",
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": "QuaternaryQuarticSos.a₀.IsHomogeneous 2 ∧ QuaternaryQuarticSos.b₀.IsHomogeneous 3 ∧ QuaternaryQuarticSos.c₀.IsHomogeneous 4 ∧ ∀ (p : Fin 4 → ℝ), 0 ≤ (MvPolynomial.eval p) (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀)",
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": "¬QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2)",
+      "QuaternaryQuarticSos.rank2_reduction": "∀ (b c : MvPolynomial (Fin 3) ℝ), QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c)) → QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.a₀ * c - b ^ 2)",
+      "QuaternaryQuarticSos.counterexample_af_not_sos": "¬QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀))",
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": "¬QuaternaryQuarticSos.IsSumOfSquares QuaternaryQuarticSos.S₀",
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": "QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2 = 7744 * (MvPolynomial.aeval ![MvPolynomial.X 0, MvPolynomial.X 0 + (1 / 2) • MvPolynomial.X 1, MvPolynomial.X 2]) QuaternaryQuarticSos.S₀ ∧ 7744 * QuaternaryQuarticSos.S₀ = (MvPolynomial.aeval ![MvPolynomial.X 0, 2 * (MvPolynomial.X 1 - MvPolynomial.X 0), MvPolynomial.X 2]) (QuaternaryQuarticSos.a₀ * QuaternaryQuarticSos.c₀ - QuaternaryQuarticSos.b₀ ^ 2)",
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": "∀ (p : Fin 3 → ℝ), 0 ≤ (MvPolynomial.eval p) QuaternaryQuarticSos.S₀ ∧ ((MvPolynomial.eval p) QuaternaryQuarticSos.S₀ = 0 ↔ p 1 = 0 ∧ p 0 * p 2 = 0)",
+      "QuaternaryQuarticSos.newton_support_of_squares": "∀ {σ ι : Type} [Fintype σ] [inst : Fintype ι] (g : ι → MvPolynomial σ ℝ) (i : ι), ∀ d ∈ (g i).support, QuaternaryQuarticSos.exponentPoint (d + d) ∈ (convexHull ℝ) (QuaternaryQuarticSos.exponentPoint '' ↑(∑ j : ι, g j ^ 2).support)"
+    },
+    "statement_sha256": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": "9bf9ce57eaab3344ec0a75048b3e94e3cf58d8d7d529588d15731a7782414fc7",
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": "9d1062cedaef969b8278f20b4cdf40ef18da8a8cbc42888609838fab1c04497a",
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": "4a2b4ee84b484d3a45b9f4696afd6e2f9f5e801fc445423f8e8e554c25e06b85",
+      "QuaternaryQuarticSos.rank2_reduction": "df86a5dcd65b9f2655d3098f9efe23f2079a12ee4a754e9a4622fbc57c7a021b",
+      "QuaternaryQuarticSos.counterexample_af_not_sos": "0c46e531bfbdc9c02c8f4c61aae6947dab3d18bd3d56d43dcb4089cbf6b9d34c",
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": "d725bf523abaf2b997a348ed63fa0a804f3b605aa0409a004c2cce05235beb65",
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": "cee1ffea900b64cd786d44407e3659103fff98242702f763f41c8904eef3fd60",
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": "418a1ec90d0f599abe548b16404babbe715d6a8bc923ffdf2157e0369fadc95f",
+      "QuaternaryQuarticSos.newton_support_of_squares": "03e09387254b470f7c1f4bc0f6f847d50994215bf2fe7cf306311d8ec4e80502"
+    },
+    "binders": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": 0,
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": 0,
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": 0,
+      "QuaternaryQuarticSos.rank2_reduction": 3,
+      "QuaternaryQuarticSos.counterexample_af_not_sos": 0,
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": 0,
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": 0,
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": 1,
+      "QuaternaryQuarticSos.newton_support_of_squares": 8
+    },
+    "witness_coverage": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": "inapplicable",
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": "inapplicable",
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": "inapplicable",
+      "QuaternaryQuarticSos.rank2_reduction": "required",
+      "QuaternaryQuarticSos.counterexample_af_not_sos": "inapplicable",
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": "inapplicable",
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": "inapplicable",
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": "inapplicable",
+      "QuaternaryQuarticSos.newton_support_of_squares": "required"
+    },
+    "nonvacuity": {
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": "True",
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": "True",
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": "True",
+      "QuaternaryQuarticSos.rank2_reduction": "∃ (b : MvPolynomial (Fin 3) ℝ) (c : MvPolynomial (Fin 3) ℝ) (_ : QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c))), True",
+      "QuaternaryQuarticSos.counterexample_af_not_sos": "True",
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": "True",
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": "True",
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": "∃ (p : Fin 3 → ℝ), True",
+      "QuaternaryQuarticSos.newton_support_of_squares": "∃ (σ : Type) (ι : Type) (inst : Fintype σ) (inst : Fintype ι) (g : ι → MvPolynomial σ ℝ) (i : ι) (d : σ →₀ ℕ) (_ : d ∈ (g i).support), True"
+    },
+    "witnesses": {
+      "QuaternaryQuarticSos.counterexample_S0_nonneg": [],
+      "QuaternaryQuarticSos.counterexample_S0_not_sos": [],
+      "QuaternaryQuarticSos.counterexample_af_not_sos": [],
+      "QuaternaryQuarticSos.counterexample_disc_change_of_vars": [],
+      "QuaternaryQuarticSos.counterexample_disc_not_sos": [],
+      "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg": [],
+      "QuaternaryQuarticSos.newton_support_of_squares": [
+        "QuaternaryQuarticSos.Sanity.newton_support_of_squares_nonvacuous"
+      ],
+      "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos": [],
+      "QuaternaryQuarticSos.rank2_reduction": [
+        "QuaternaryQuarticSos.Sanity.rank2_reduction_nonvacuous"
+      ]
+    },
+    "surface": [
+      "QuaternaryQuarticSos.IsSumOfSquares",
+      "QuaternaryQuarticSos.embed3",
+      "QuaternaryQuarticSos.c₀",
+      "QuaternaryQuarticSos.b₀",
+      "QuaternaryQuarticSos.a₀",
+      "QuaternaryQuarticSos.S₀",
+      "QuaternaryQuarticSos.exponentPoint"
+    ],
+    "domain_model_surface": [
+      "QuaternaryQuarticSos.IsSumOfSquares",
+      "QuaternaryQuarticSos.embed3",
+      "QuaternaryQuarticSos.c₀",
+      "QuaternaryQuarticSos.b₀",
+      "QuaternaryQuarticSos.a₀",
+      "QuaternaryQuarticSos.S₀",
+      "QuaternaryQuarticSos.exponentPoint"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "QuaternaryQuarticSos.S₀",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_X0",
+        "statement": "¬QuaternaryQuarticSos.IsSumOfSquares (MvPolynomial.X 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "QuaternaryQuarticSos.Sanity.newton_support_of_squares_nonvacuous",
+        "statement": "∃ (σ : Type) (ι : Type) (x : Fintype σ) (x : Fintype ι) (g : ι → MvPolynomial σ ℝ) (i : ι) (d : σ →₀ ℕ) (_ : d ∈ (g i).support), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.exponentPoint"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.undoubled_exponent_fails",
+        "statement": "QuaternaryQuarticSos.exponentPoint (Finsupp.single 0 1) ∉ (convexHull ℝ) (QuaternaryQuarticSos.exponentPoint '' ↑(MvPolynomial.X 0 ^ 2).support)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.exponentPoint"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.exponentPoint_off_diagonal",
+        "statement": "QuaternaryQuarticSos.exponentPoint (Finsupp.single 0 3) 1 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.exponentPoint"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.support_instead_of_hull_fails",
+        "statement": "QuaternaryQuarticSos.exponentPoint (Finsupp.single 0 2) ∉ QuaternaryQuarticSos.exponentPoint '' ↑((1 - MvPolynomial.X 0 ^ 2) ^ 2 + MvPolynomial.X 0 ^ 2 + MvPolynomial.X 0 ^ 2).support"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.embed3",
+          "QuaternaryQuarticSos.a₀",
+          "QuaternaryQuarticSos.b₀",
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.f0_eval_strictly_pos_point",
+        "statement": "(MvPolynomial.eval ![0, 0, 0, 1]) (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀) = 9216"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.embed3",
+          "QuaternaryQuarticSos.a₀",
+          "QuaternaryQuarticSos.b₀",
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.f0_eval_projective_zero",
+        "statement": "(MvPolynomial.eval ![-33, 1, -2, 0]) (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.b₀ * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.c₀) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.embed3"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.embed3_X0_ne_X0_four",
+        "statement": "QuaternaryQuarticSos.embed3 (MvPolynomial.X 0) ≠ MvPolynomial.X 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.c0_eval_unit_x",
+        "statement": "(MvPolynomial.eval ![1, 0, 0]) QuaternaryQuarticSos.c₀ = 22385"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "QuaternaryQuarticSos.Sanity.counterexample_S0_nonneg_nonvacuous",
+        "statement": "∃ (x : Fin 3 → ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.isSumOfSquares_sq_X0",
+        "statement": "QuaternaryQuarticSos.IsSumOfSquares (MvPolynomial.X 0 ^ 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.c0_eval_origin_zero",
+        "statement": "(MvPolynomial.eval ![0, 0, 0]) QuaternaryQuarticSos.c₀ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.S₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.S0_eval_unit_y",
+        "statement": "(MvPolynomial.eval ![0, 1, 0]) QuaternaryQuarticSos.S₀ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.a₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.a0_eval_unit_x",
+        "statement": "(MvPolynomial.eval ![1, 0, 0]) QuaternaryQuarticSos.a₀ = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.b₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.b0_ne_zero",
+        "statement": "QuaternaryQuarticSos.b₀ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.isSumOfSquares_zero",
+        "statement": "QuaternaryQuarticSos.IsSumOfSquares 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.embed3"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.embed3_eval_cons",
+        "statement": "∀ (P : MvPolynomial (Fin 3) ℝ) (u : ℝ) (q : Fin 3 → ℝ), (MvPolynomial.eval (Fin.cons u q)) (QuaternaryQuarticSos.embed3 P) = (MvPolynomial.eval q) P"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_neg_one",
+        "statement": "¬QuaternaryQuarticSos.IsSumOfSquares (-1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.b₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.b0_eval_unit_x",
+        "statement": "(MvPolynomial.eval ![1, 0, 0]) QuaternaryQuarticSos.b₀ = 121"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.S₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.S0_eval_unit_xz",
+        "statement": "(MvPolynomial.eval ![1, 0, 1]) QuaternaryQuarticSos.S₀ = 1401 / 484"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.a₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.a0_eval_z_axis_zero",
+        "statement": "(MvPolynomial.eval ![0, 0, 1]) QuaternaryQuarticSos.a₀ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.a₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.a0_ne_zero",
+        "statement": "QuaternaryQuarticSos.a₀ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.S₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.S0_eval_zero_locus",
+        "statement": "(MvPolynomial.eval ![1, 0, 0]) QuaternaryQuarticSos.S₀ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.S₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.S0_ne_zero",
+        "statement": "QuaternaryQuarticSos.S₀ ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.choi_lam_af_sos_sanity",
+        "statement": "have u := MvPolynomial.X 0;\nhave x := MvPolynomial.X 1;\nhave y := MvPolynomial.X 2;\nhave z := MvPolynomial.X 3;\nhave a := y ^ 2 + z ^ 2;\nhave Q := a * u ^ 2 - 4 * x * y * z * u + x ^ 4 + y ^ 2 * z ^ 2;\nQuaternaryQuarticSos.IsSumOfSquares (a * Q)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.IsSumOfSquares",
+          "QuaternaryQuarticSos.embed3",
+          "QuaternaryQuarticSos.a₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.rank2_reduction_nonvacuous",
+        "statement": "∃ (b : MvPolynomial (Fin 3) ℝ) (c : MvPolynomial (Fin 3) ℝ) (_ : QuaternaryQuarticSos.IsSumOfSquares (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * (QuaternaryQuarticSos.embed3 QuaternaryQuarticSos.a₀ * MvPolynomial.X 0 ^ 2 + 2 * QuaternaryQuarticSos.embed3 b * MvPolynomial.X 0 + QuaternaryQuarticSos.embed3 c))), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.exponentPoint"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.exponentPoint_single",
+        "statement": "QuaternaryQuarticSos.exponentPoint (Finsupp.single 0 3) 0 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.b₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.b0_eval_z_axis_zero",
+        "statement": "(MvPolynomial.eval ![0, 0, 1]) QuaternaryQuarticSos.b₀ = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.c0_eval_z_axis_pos",
+        "statement": "(MvPolynomial.eval ![0, 0, 1]) QuaternaryQuarticSos.c₀ = 9216"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "QuaternaryQuarticSos.c₀"
+        ],
+        "name": "QuaternaryQuarticSos.Sanity.c0_ne_zero",
+        "statement": "QuaternaryQuarticSos.c₀ ≠ 0"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "QuaternaryQuarticSos.Sanity.S0_eval_unit_xz",
+        "QuaternaryQuarticSos.Sanity.S0_eval_unit_y",
+        "QuaternaryQuarticSos.Sanity.S0_eval_zero_locus",
+        "QuaternaryQuarticSos.Sanity.a0_eval_unit_x",
+        "QuaternaryQuarticSos.Sanity.a0_eval_z_axis_zero",
+        "QuaternaryQuarticSos.Sanity.b0_eval_unit_x",
+        "QuaternaryQuarticSos.Sanity.b0_eval_z_axis_zero",
+        "QuaternaryQuarticSos.Sanity.c0_eval_origin_zero",
+        "QuaternaryQuarticSos.Sanity.c0_eval_unit_x",
+        "QuaternaryQuarticSos.Sanity.c0_eval_z_axis_pos",
+        "QuaternaryQuarticSos.Sanity.choi_lam_af_sos_sanity",
+        "QuaternaryQuarticSos.Sanity.embed3_eval_cons",
+        "QuaternaryQuarticSos.Sanity.exponentPoint_single",
+        "QuaternaryQuarticSos.Sanity.f0_eval_projective_zero",
+        "QuaternaryQuarticSos.Sanity.f0_eval_strictly_pos_point",
+        "QuaternaryQuarticSos.Sanity.isSumOfSquares_sq_X0",
+        "QuaternaryQuarticSos.Sanity.isSumOfSquares_zero"
+      ],
+      "negative": [
+        "QuaternaryQuarticSos.Sanity.S0_ne_zero",
+        "QuaternaryQuarticSos.Sanity.a0_ne_zero",
+        "QuaternaryQuarticSos.Sanity.b0_ne_zero",
+        "QuaternaryQuarticSos.Sanity.c0_ne_zero",
+        "QuaternaryQuarticSos.Sanity.embed3_X0_ne_X0_four",
+        "QuaternaryQuarticSos.Sanity.exponentPoint_off_diagonal",
+        "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_X0",
+        "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_neg_one",
+        "QuaternaryQuarticSos.Sanity.support_instead_of_hull_fails",
+        "QuaternaryQuarticSos.Sanity.undoubled_exponent_fails"
+      ]
+    }
+  },
+  "target": "QuaternaryQuarticSos",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "QuaternaryQuarticSos/Sanity.lean",
+  "source_files": 6,
+  "sources_sha256": "7748e326f6194184a726136822068a27540da8380f391e2c177d3f5928831c2f",
+  "per_file_sha256": {
+    "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
+    "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
+    "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+    "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e",
+    "QuaternaryQuarticSos/Sanity.lean": "3d4769c76a2708511e2f37dbce61688594284861d9044f4bc7d27cee184c284e",
+    "QuaternaryQuarticSos/Verify.lean": "553c2476f2c616cbfd752679c29e347dd852c82c129220b9cbf6ae7dd6fea247"
+  },
+  "inputs_sha256": {
+    "QuaternaryQuarticSos/Verify.lean": "553c2476f2c616cbfd752679c29e347dd852c82c129220b9cbf6ae7dd6fea247",
+    "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
+    "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
+    "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+    "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "13935de9d036d2baf99f058f86500fc05f94f9e5800a213c6e3f8b57b88c3788"
+  },
+  "per_file_code_signatures": {
+    "QuaternaryQuarticSos.lean": {
+      "code_sha256": "571f6dd0385cc4b07ff77d9b8870f43f1f2e0e3ffce8f7d15545e6353d27a5f6",
+      "code_lines": 4,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "QuaternaryQuarticSos/Basic.lean": {
+      "code_sha256": "51dd3b0636cc84060d4ebc8d5755d1aef8eba7cfaa708fd9844be2d7360e6f67",
+      "code_lines": 1468,
+      "doc_slots": [
+        [
+          27,
+          false,
+          "mod_doc"
+        ],
+        [
+          907,
+          false,
+          "decl_doc"
+        ],
+        [
+          1347,
+          false,
+          "decl_doc"
+        ],
+        [
+          1354,
+          false,
+          "decl_doc"
+        ],
+        [
+          1357,
+          false,
+          "decl_doc"
+        ],
+        [
+          1363,
+          false,
+          "decl_doc"
+        ],
+        [
+          1366,
+          false,
+          "decl_doc"
+        ],
+        [
+          1403,
+          false,
+          "decl_doc"
+        ],
+        [
+          1452,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "QuaternaryQuarticSos/Defs.lean": {
+      "code_sha256": "a1a6f21e83e0c0af6437fa1ce61b21465d56ac17b63b0643ce449d2c48ef02fd",
+      "code_lines": 33,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "QuaternaryQuarticSos/Newton.lean": {
+      "code_sha256": "13f4b4dd29d5000dbadf156db2d2bbc58e9c24fb6604776ba9ea765b0916761d",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "QuaternaryQuarticSos/Sanity.lean": {
+      "code_sha256": "546bf05b5036e4d803b1b860546da898e9046aa4994b7b3020a81586a27fb749",
+      "code_lines": 169,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "mod_doc"
+        ],
+        [
+          104,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "QuaternaryQuarticSos/Verify.lean": {
+      "code_sha256": "5c39f382e78ba2feaeb364c5db9d7eff1e52bb1ad155fb3a7ebd22bb255f013a",
+      "code_lines": 11,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "13935de9d036d2baf99f058f86500fc05f94f9e5800a213c6e3f8b57b88c3788",
+    "lakefile.toml": "ba4c6cae72530c2ac18b83726df0a6e020e04669ca675e7d4ca92d27cf477b02"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_X0",
+      "QuaternaryQuarticSos.Sanity.newton_support_of_squares_nonvacuous",
+      "QuaternaryQuarticSos.Sanity.undoubled_exponent_fails",
+      "QuaternaryQuarticSos.Sanity.exponentPoint_off_diagonal",
+      "QuaternaryQuarticSos.Sanity.support_instead_of_hull_fails",
+      "QuaternaryQuarticSos.Sanity.f0_eval_strictly_pos_point",
+      "QuaternaryQuarticSos.Sanity.f0_eval_projective_zero",
+      "QuaternaryQuarticSos.Sanity.embed3_X0_ne_X0_four",
+      "QuaternaryQuarticSos.Sanity.c0_eval_unit_x",
+      "QuaternaryQuarticSos.Sanity.counterexample_S0_nonneg_nonvacuous",
+      "QuaternaryQuarticSos.Sanity.isSumOfSquares_sq_X0",
+      "QuaternaryQuarticSos.Sanity.c0_eval_origin_zero",
+      "QuaternaryQuarticSos.Sanity.S0_eval_unit_y",
+      "QuaternaryQuarticSos.Sanity.a0_eval_unit_x",
+      "QuaternaryQuarticSos.Sanity.b0_ne_zero",
+      "QuaternaryQuarticSos.Sanity.isSumOfSquares_zero",
+      "QuaternaryQuarticSos.Sanity.embed3_eval_cons",
+      "QuaternaryQuarticSos.Sanity.not_isSumOfSquares_neg_one",
+      "QuaternaryQuarticSos.Sanity.b0_eval_unit_x",
+      "QuaternaryQuarticSos.Sanity.S0_eval_unit_xz",
+      "QuaternaryQuarticSos.Sanity.a0_eval_z_axis_zero",
+      "QuaternaryQuarticSos.Sanity.a0_ne_zero",
+      "QuaternaryQuarticSos.Sanity.S0_eval_zero_locus",
+      "QuaternaryQuarticSos.Sanity.S0_ne_zero",
+      "QuaternaryQuarticSos.Sanity.choi_lam_af_sos_sanity",
+      "QuaternaryQuarticSos.Sanity.rank2_reduction_nonvacuous",
+      "QuaternaryQuarticSos.Sanity.exponentPoint_single",
+      "QuaternaryQuarticSos.Sanity.b0_eval_z_axis_zero",
+      "QuaternaryQuarticSos.Sanity.c0_eval_z_axis_pos",
+      "QuaternaryQuarticSos.Sanity.c0_ne_zero"
+    ],
+    "nonvacuous_witnesses": 2,
+    "positive_tests": 17,
+    "negative_tests": 10,
+    "errors": []
+  },
+  "axioms_out": "QuaternaryQuarticSos/axioms.out",
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "reader_sha256": "13935de9d036d2baf99f058f86500fc05f94f9e5800a213c6e3f8b57b88c3788",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

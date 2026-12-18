@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos",
+    "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg",
+    "QuaternaryQuarticSos.counterexample_disc_not_sos",
+    "QuaternaryQuarticSos.rank2_reduction",
+    "QuaternaryQuarticSos.counterexample_af_not_sos",
+    "QuaternaryQuarticSos.counterexample_S0_not_sos",
+    "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+    "QuaternaryQuarticSos.counterexample_S0_nonneg",
+    "QuaternaryQuarticSos.newton_support_of_squares"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}
