@@ -178,7 +178,7 @@ automation:
         spend_usd: "not tracked"
         hardware: "local sandboxed seats"
   spend_usd: "not tracked"
-  notes: "The human operator curated the repository. AI systems performed discovery, formalization and independent statement checks. The Lean 4 kernel checked the proofs. No human mathematician has yet refereed the proof."
+  notes: "The human operator curated the repository. AI systems performed discovery, formalization and automated statement-fidelity checks. The Lean 4 kernel checked the proofs. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "Ternary forms in R[x, y, z] are represented as MvPolynomial (Fin 3) R and embedded into R[u, x, y, z] = MvPolynomial (Fin 4) R via embed3 := MvPolynomial.rename Fin.succ (variable 0 is u; variables 1, 2, 3 are x, y, z). Global nonnegativity is stated pointwise over all p : Fin 4 -> R, and sum-of-squares membership is stated directly as existence of a finite family g : Fin m -> MvPolynomial (Fin n) R with P = sum_i (g i)^2. The explicit counterexample (a_0, b_0, c_0) has rank-2 a_0 = x^2 + y^2, which is within the explicit scope of arXiv:1511.03473v4 (Section 1, Section 3.1, and Section 4.1). In the Newton polytope lemma, exponentPoint casts each natural coordinate to a real number. Doubling the exponent before testing membership in the convex hull expresses membership in the half-scaled Newton polytope."
