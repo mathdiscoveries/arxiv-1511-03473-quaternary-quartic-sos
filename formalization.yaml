@@ -18,12 +18,12 @@ sources:
   - title: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+    id: "https://doi.org/10.5281/zenodo.25407700"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+    location: "https://doi.org/10.5281/zenodo.25407700"
     relationship: other
     author_endorsement: participated
-    note: "Archive record and source claim ledger stating all 9 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Archive record and source claim ledger stating all 9 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos."
   - title: "An efficient sum of squares nonnegativity certificate for quaternary quartic"
     authors:
       - "Dmitrii V. Pasechnik"
