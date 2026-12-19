@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0001-6221-9014"
 license: Apache-2.0
 url: "https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+repository-code: "https://github.com/mathdiscoveries/arxiv-1511-03473-quaternary-quartic-sos"
 abstract: >-
   Pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization disproving
   Dmitrii V. Pasechnik's q = a conjecture (arXiv:1511.03473v4, Abstract and
