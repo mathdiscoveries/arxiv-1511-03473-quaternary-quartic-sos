@@ -1,0 +1,408 @@
+{
+  "schema_version": 2,
+  "paper_title": "An Explicit Integer Counterexample and Lean 4 Proof for the Prescribed Multiplier q = a on Quaternary Quartics",
+  "human_referee_status": "unrefereed",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "QuaternaryQuarticSos",
+    "root_module": "QuaternaryQuarticSos",
+    "verify_file": "QuaternaryQuarticSos/Verify.lean",
+    "axioms_out": "QuaternaryQuarticSos/axioms.out",
+    "receipt_json": "QuaternaryQuarticSos/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": true,
+    "closure_hashes": {
+      "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
+      "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
+      "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+      "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",
+      "lakefile_stanzas": "457058b57a7210e8198fa11228471bbeef02fc0780db919ed661fc860a7eac3f"
+    },
+    "closure_code_signatures": {
+      "QuaternaryQuarticSos.lean": {
+        "code_sha256": "571f6dd0385cc4b07ff77d9b8870f43f1f2e0e3ffce8f7d15545e6353d27a5f6",
+        "code_lines": 4,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "QuaternaryQuarticSos/Basic.lean": {
+        "code_sha256": "51dd3b0636cc84060d4ebc8d5755d1aef8eba7cfaa708fd9844be2d7360e6f67",
+        "code_lines": 1468,
+        "doc_slots": [
+          [
+            27,
+            false,
+            "mod_doc"
+          ],
+          [
+            907,
+            false,
+            "decl_doc"
+          ],
+          [
+            1347,
+            false,
+            "decl_doc"
+          ],
+          [
+            1354,
+            false,
+            "decl_doc"
+          ],
+          [
+            1357,
+            false,
+            "decl_doc"
+          ],
+          [
+            1363,
+            false,
+            "decl_doc"
+          ],
+          [
+            1366,
+            false,
+            "decl_doc"
+          ],
+          [
+            1403,
+            false,
+            "decl_doc"
+          ],
+          [
+            1452,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "QuaternaryQuarticSos/Defs.lean": {
+        "code_sha256": "a1a6f21e83e0c0af6437fa1ce61b21465d56ac17b63b0643ce449d2c48ef02fd",
+        "code_lines": 33,
+        "doc_slots": [
+          [
+            8,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ],
+          [
+            20,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "QuaternaryQuarticSos/Newton.lean": {
+        "code_sha256": "13f4b4dd29d5000dbadf156db2d2bbc58e9c24fb6604776ba9ea765b0916761d",
+        "code_lines": 72,
+        "doc_slots": [
+          [
+            7,
+            false,
+            "mod_doc"
+          ],
+          [
+            10,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    },
+    "snapshot_json": "trust-snapshot.json"
+  },
+  "core_definitions": [
+    {
+      "name": "QuaternaryQuarticSos.embed3",
+      "role": "core",
+      "prose_ref": "Definitions, Notation, and Setup (Section 2)",
+      "note": "The algebra map R[x,y,z] -> R[u,x,y,z] renaming variables 0,1,2 to 1,2,3; variable 0 is u."
+    },
+    {
+      "name": "QuaternaryQuarticSos.IsSumOfSquares",
+      "role": "core",
+      "prose_ref": "Definitions, Notation, and Setup (Section 2)",
+      "note": "P is a finite sum of squares of real polynomials in the same variables."
+    },
+    {
+      "name": "QuaternaryQuarticSos.a₀",
+      "role": "core",
+      "prose_ref": "Theorem 1 (Section 1)",
+      "note": "a0 = x^2 + y^2."
+    },
+    {
+      "name": "QuaternaryQuarticSos.b₀",
+      "role": "core",
+      "prose_ref": "Theorem 1 (Section 1)",
+      "note": "b0 = 121x^3 - 22x^2y + 96yz^2 with real coefficients."
+    },
+    {
+      "name": "QuaternaryQuarticSos.c₀",
+      "role": "core",
+      "prose_ref": "Theorem 1 (Section 1)",
+      "note": "c0 = 22385x^4 + 17908x^3y + 7139x^2y^2 - 10032x^2z^2 + 1452xy^3 + 121y^4 + 9216z^4 with real coefficients."
+    },
+    {
+      "name": "QuaternaryQuarticSos.S₀",
+      "role": "core",
+      "prose_ref": "Equation (3) (Section 2)",
+      "note": "S0 = (144/121)X^2Z^4 + (75/44)X^4Z^2 + Y^6 - 3X^2Y^2Z^2."
+    },
+    {
+      "name": "QuaternaryQuarticSos.exponentPoint",
+      "role": "core",
+      "prose_ref": "Definitions, Notation, and Setup (Section 2)",
+      "note": "View each natural exponent of a monomial as a real coordinate in the same variable."
+    }
+  ],
+  "theorem_signatures": [
+    {
+      "claim_id": "C1",
+      "decl": "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "L1",
+      "decl": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "L2",
+      "decl": "QuaternaryQuarticSos.counterexample_S0_nonneg",
+      "applicability": "instantiable",
+      "assumptions_plain": "p is an arbitrary point in R^3 (Fin 3 -> Real).",
+      "witness_status": "verified",
+      "witness_decl": "QuaternaryQuarticSos.Sanity.counterexample_S0_nonneg_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C2",
+      "decl": "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "L3",
+      "decl": "QuaternaryQuarticSos.newton_support_of_squares",
+      "applicability": "instantiable",
+      "assumptions_plain": "For finite sets of variables and indices, g is a family of real polynomials and d occurs with nonzero coefficient in a member g i.",
+      "witness_status": "verified",
+      "witness_decl": "QuaternaryQuarticSos.Sanity.newton_support_of_squares_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "L4",
+      "decl": "QuaternaryQuarticSos.counterexample_S0_not_sos",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "C3",
+      "decl": "QuaternaryQuarticSos.counterexample_disc_not_sos",
+      "applicability": "unconditional"
+    },
+    {
+      "claim_id": "C4",
+      "decl": "QuaternaryQuarticSos.rank2_reduction",
+      "applicability": "instantiable",
+      "assumptions_plain": "b and c are arbitrary real polynomials in x, y, z, and a0(a0 u^2 + 2bu + c) is a sum of squares in R[u,x,y,z].",
+      "witness_status": "verified",
+      "witness_decl": "QuaternaryQuarticSos.Sanity.rank2_reduction_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "C5",
+      "decl": "QuaternaryQuarticSos.counterexample_af_not_sos",
+      "applicability": "unconditional"
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "QuaternaryQuarticSos.b₀",
+      "trap": "nat_truncating_sub",
+      "operand_key": "- 22 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 1",
+      "guarded_obligation": "none: ring subtraction",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Subtraction here is in MvPolynomial (Fin 3) Real, a commutative ring, so it is ordinary polynomial subtraction; no natural-number truncation can occur."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.c₀",
+      "trap": "nat_truncating_sub",
+      "operand_key": "- 10032 * MvPolynomial.X 0 ^ 2 * MvPolynomial.X 2 ^ 2",
+      "guarded_obligation": "none: ring subtraction",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Subtraction here is in MvPolynomial (Fin 3) Real, a commutative ring, so it is ordinary polynomial subtraction; no natural-number truncation can occur."
+    },
+    {
+      "decl": "QuaternaryQuarticSos.rank2_reduction",
+      "trap": "nat_truncating_sub",
+      "operand_key": "a₀ * c - b ^ 2",
+      "guarded_obligation": "none: ring subtraction",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Subtraction here is in MvPolynomial (Fin 3) Real, a commutative ring, so it is ordinary polynomial subtraction; no natural-number truncation can occur."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "C1",
+      "tex_label": "thm:main",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Pasechnik's `q = a` conjecture (arXiv:1511.03473v4, Abstract and Section 1) is false: it is not true that for every triple of homogeneous real ternary forms a, b, c of degrees 2, 3, 4 such that f(u, x, y, z) = a u^2 + 2 b u + c is globally nonnegative on R^4, the product a * f is a sum of squares in R[u, x, y, z].",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.not_quaternary_quartic_single_multiplier_sos",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "L1",
+      "tex_label": "lem:S0",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "The discriminant Delta_0(x,y,z) equals 7744 S_0(x, x+y/2, z), and equivalently 7744 S_0(X,Y,Z) = Delta_0(X, 2(Y-X), Z), where 7744 = 88^2.",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_disc_change_of_vars",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "L2",
+      "tex_label": "lem:S0nonneg",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "S_0(X,Y,Z) >= 0 for all real X, Y, Z, with equality exactly when Y = 0 and XZ = 0.",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_S0_nonneg",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C2",
+      "tex_label": "prop:nonneg",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "The explicit integer ternary forms (a_0, b_0, c_0) are homogeneous of degrees 2, 3, 4 respectively, and the quaternary quartic f_0(u, x, y, z) = a_0 u^2 + 2 b_0 u + c_0 is globally nonnegative on R^4.",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_homogeneous_and_nonneg",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "L3",
+      "tex_label": "lem:newton",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "If P is a sum of squares of real polynomials g_j, every exponent of every g_j lies in half the Newton polytope of P.",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.newton_support_of_squares",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "L4",
+      "tex_label": "lem:notsos",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "The sextic S_0 is not a sum of squares in R[X,Y,Z].",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_S0_not_sos",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated (proved in Lean via a rational separating functional; the paper also gives an independent written Newton-polygon proof).",
+      "artifact_ids": []
+    },
+    {
+      "id": "C3",
+      "tex_label": "prop:disc",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "The ternary sextic discriminant Delta_0 = a_0 c_0 - b_0^2 is not a sum of squares in R[x, y, z].",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_disc_not_sos",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C4",
+      "tex_label": "thm:rank2",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Rank-2 Reduction Theorem: for a_0 = x^2 + y^2 and arbitrary ternary polynomials b, c in R[x, y, z], if a_0 * (a_0 u^2 + 2 b u + c) is a sum of squares in R[u, x, y, z], then the discriminant a_0 c - b^2 is a sum of squares in R[x, y, z].",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.rank2_reduction",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    },
+    {
+      "id": "C5",
+      "tex_label": "prop:af",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For the counterexample (a_0, b_0, c_0), the quaternary sextic a_0 * f_0 is not a sum of squares in R[u, x, y, z].",
+      "tier": "lean_kernel",
+      "lean_decl": "QuaternaryQuarticSos.counterexample_af_not_sos",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    }
+  ],
+  "sanity_witnesses": []
+}

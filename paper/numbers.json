@@ -1,0 +1,592 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "a0_homogeneous_deg2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "b0_homogeneous_deg3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c0_homogeneous_deg4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "f0_homogeneous_deg4",
+      "ok": true
+    },
+    {
+      "detail": "a f = (a u + b)^2 + (a c - b^2) for the triple",
+      "name": "completing_square_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_scale_is_88_squared",
+      "ok": true
+    },
+    {
+      "detail": "a0 c0 - b0^2 = 7744 S0(x, x + y/2, z)",
+      "name": "disc_equals_scaled_S0",
+      "ok": true
+    },
+    {
+      "detail": "7744 S0(x, y, z) = Delta0(x, 2(y - x), z)",
+      "name": "S0_equals_scaled_disc_inverse",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_z4_part",
+      "ok": true
+    },
+    {
+      "detail": "a0 c0(z=0) - (121x^3 - 22x^2y)^2 = 121 (2x + y)^6",
+      "name": "disc_z0_part",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_z2_part",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_parts_match_rhs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_parts_exhaust",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "disc_z2_x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "zz_xy_integral",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "zz_yy_integral",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scaled_75_44_integral",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "scaled_3_integral",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "b0_z_free_part",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "z_free_difference",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ag2_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ag3_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ag4_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bb0_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bb1_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bb2_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dd2_positive_integer",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S0_is_motzkin_plus_positive_terms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "motzkin_vanishes_at_ones",
+      "ok": true
+    },
+    {
+      "detail": "f0(u, 0, 0, z) = 9216 z^4",
+      "name": "f0_on_axis_xy_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S0_support",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_newton_points",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "xyz_square_unique_pair",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "S0_xyz_coeff_negative",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "f0_zero_at_eu",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "f0_zero_at_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "triple_at_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "f0_singular_at_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "f0_singular_at_eu",
+      "ok": true
+    },
+    {
+      "detail": "half the Hessian of f0 at p2 is 5 (u + 77x + 22y)^2 + 2640 z^2",
+      "name": "multiplier_at_p2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_transformed_deg2_in_x",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_quadratic_decomp",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_leading_coeff",
+      "ok": true
+    },
+    {
+      "detail": "exact 9-term discriminant D(l, t, z) at second zero p2",
+      "name": "p2_disc_exact_expansion",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_disc_even_in_z",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_disc_l4z2_zero",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_w_collinear_identity",
+      "ok": true
+    },
+    {
+      "detail": "||p - r/96||^2 = 0 from coefficient identities",
+      "name": "p2_p_collinear_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_arc_order",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_arc_degree_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_arc_degree_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_cubic_terms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p2_arc_perturbation",
+      "ok": true
+    },
+    {
+      "detail": "<p, q>^2 = 116160^2 > 2640 * 1597200 = ||p||^2 ||q||^2",
+      "name": "p2_cauchy_schwarz_contradiction",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "d2_plus_e2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lagrange_identity",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "moment_matrix_positive_definite",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "L_S0_value",
+      "ok": true
+    },
+    {
+      "detail": "'True\\n'",
+      "name": "witness_box_prints_true",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "L_S0": {
+      "auxiliary": false,
+      "key": "L_S0",
+      "note": "the functional of Remark rem:lean-route at S0",
+      "ratio": null,
+      "raw": "-3655/1936",
+      "tex": "-\\tfrac{3655}{1936}",
+      "word": null
+    },
+    "ag2": {
+      "auxiliary": false,
+      "key": "ag2",
+      "note": "coefficient of x^4 y^2 in a z-free sextic",
+      "ratio": null,
+      "raw": "29524",
+      "tex": "29524",
+      "word": "twenty-nine thousand five hundred twenty-four"
+    },
+    "ag3": {
+      "auxiliary": false,
+      "key": "ag3",
+      "note": "coefficient of x^3 y^3 in a z-free sextic",
+      "ratio": null,
+      "raw": "19360",
+      "tex": "19360",
+      "word": "nineteen thousand three hundred sixty"
+    },
+    "ag4": {
+      "auxiliary": false,
+      "key": "ag4",
+      "note": "coefficient of x^2 y^4 in a z-free sextic",
+      "ratio": null,
+      "raw": "7260",
+      "tex": "7260",
+      "word": "seven thousand two hundred sixty"
+    },
+    "all_claims": {
+      "auxiliary": false,
+      "key": "all_claims",
+      "note": "all manifest claims",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "bb0": {
+      "auxiliary": false,
+      "key": "bb0",
+      "note": "coefficient of x^6 y^0 in a z-free sextic",
+      "ratio": null,
+      "raw": "14641",
+      "tex": "14641",
+      "word": "fourteen thousand six hundred forty-one"
+    },
+    "bb1": {
+      "auxiliary": false,
+      "key": "bb1",
+      "note": "coefficient of x^5 y^1 in a z-free sextic",
+      "ratio": null,
+      "raw": "5324",
+      "tex": "5324",
+      "word": "five thousand three hundred twenty-four"
+    },
+    "bb2": {
+      "auxiliary": false,
+      "key": "bb2",
+      "note": "coefficient of x^4 y^2 in a z-free sextic",
+      "ratio": null,
+      "raw": "484",
+      "tex": "484",
+      "word": "four hundred eighty-four"
+    },
+    "dd2": {
+      "auxiliary": false,
+      "key": "dd2",
+      "note": "coefficient of x^4 y^2 in a z-free sextic",
+      "ratio": null,
+      "raw": "29040",
+      "tex": "29040",
+      "word": "twenty-nine thousand forty"
+    },
+    "half_newton_count": {
+      "auxiliary": false,
+      "key": "half_newton_count",
+      "note": "lattice points of Newt(S0)/2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "lean_claims": {
+      "auxiliary": false,
+      "key": "lean_claims",
+      "note": "all claims proved in Lean",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "main-result claims",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "main-result claims proved in Lean",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "moment_size": {
+      "auxiliary": false,
+      "key": "moment_size",
+      "note": "cubic monomials in three variables",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "p2_cs_lhs": {
+      "auxiliary": false,
+      "key": "p2_cs_lhs",
+      "note": "Cauchy-Schwarz LHS 116160^2 at p2",
+      "ratio": null,
+      "raw": "13493145600",
+      "tex": "13493145600",
+      "word": null
+    },
+    "p2_cs_rhs": {
+      "auxiliary": false,
+      "key": "p2_cs_rhs",
+      "note": "Cauchy-Schwarz RHS 2640 * 1597200 at p2",
+      "ratio": null,
+      "raw": "4216608000",
+      "tex": "4216608000",
+      "word": null
+    },
+    "p2_l2": {
+      "auxiliary": false,
+      "key": "p2_l2",
+      "note": "l^2 z^4 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "9216",
+      "tex": "9216",
+      "word": "nine thousand two hundred sixteen"
+    },
+    "p2_l2t2": {
+      "auxiliary": false,
+      "key": "p2_l2t2",
+      "note": "l^2 t^2 z^2 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "6864",
+      "tex": "6864",
+      "word": "six thousand eight hundred sixty-four"
+    },
+    "p2_l3t": {
+      "auxiliary": false,
+      "key": "p2_l3t",
+      "note": "l^3 t z^2 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "192",
+      "tex": "192",
+      "word": "one hundred ninety-two"
+    },
+    "p2_lt": {
+      "auxiliary": false,
+      "key": "p2_lt",
+      "note": "l t z^4 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "912384",
+      "tex": "912384",
+      "word": "nine hundred twelve thousand three hundred eighty-four"
+    },
+    "p2_lt3": {
+      "auxiliary": false,
+      "key": "p2_lt3",
+      "note": "minus l t^3 z^2 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "232320",
+      "tex": "232320",
+      "word": "two hundred thirty-two thousand three hundred twenty"
+    },
+    "p2_p_sq": {
+      "auxiliary": false,
+      "key": "p2_p_sq",
+      "note": "squared norm ||p||^2 = 2640 at p2",
+      "ratio": null,
+      "raw": "2640",
+      "tex": "2640",
+      "word": "two thousand six hundred forty"
+    },
+    "p2_pq": {
+      "auxiliary": false,
+      "key": "p2_pq",
+      "note": "minus inner product <p, q> = 116160 at p2",
+      "ratio": null,
+      "raw": "116160",
+      "tex": "116160",
+      "word": "one hundred sixteen thousand one hundred sixty"
+    },
+    "p2_t2": {
+      "auxiliary": false,
+      "key": "p2_t2",
+      "note": "minus t^2 z^4 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "12266496",
+      "tex": "12266496",
+      "word": null
+    },
+    "p2_t4": {
+      "auxiliary": false,
+      "key": "p2_t4",
+      "note": "t^4 z^2 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "1597200",
+      "tex": "1597200",
+      "word": null
+    },
+    "p2_vw": {
+      "auxiliary": false,
+      "key": "p2_vw",
+      "note": "scale in t = -96s^2 on the arc at p2",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "p2_z6": {
+      "auxiliary": false,
+      "key": "p2_z6",
+      "note": "z^6 coeff of D(l, t, z) at p2",
+      "ratio": null,
+      "raw": "24330240",
+      "tex": "24330240",
+      "word": null
+    },
+    "scaled_3": {
+      "auxiliary": false,
+      "key": "scaled_3",
+      "note": "3 * 7744 / 4",
+      "ratio": null,
+      "raw": "5808",
+      "tex": "5808",
+      "word": "five thousand eight hundred eight"
+    },
+    "scaled_75_44": {
+      "auxiliary": false,
+      "key": "scaled_75_44",
+      "note": "7744 * 75/44",
+      "ratio": null,
+      "raw": "13200",
+      "tex": "13200",
+      "word": "thirteen thousand two hundred"
+    },
+    "support_claims": {
+      "auxiliary": false,
+      "key": "support_claims",
+      "note": "supporting claims",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "zz_xy": {
+      "auxiliary": false,
+      "key": "zz_xy",
+      "note": "minus the x^3 y z^2 coefficient of Delta0",
+      "ratio": null,
+      "raw": "23232",
+      "tex": "23232",
+      "word": "twenty-three thousand two hundred thirty-two"
+    },
+    "zz_yy": {
+      "auxiliary": false,
+      "key": "zz_yy",
+      "note": "minus the x^2 y^2 z^2 coefficient",
+      "ratio": null,
+      "raw": "5808",
+      "tex": "5808",
+      "word": "five thousand eight hundred eight"
+    }
+  }
+}
