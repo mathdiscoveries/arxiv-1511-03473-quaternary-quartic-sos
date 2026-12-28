@@ -166,6 +166,7 @@ https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos):
 
 Companion page and verification archive:
 <https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos>
+- **Grigoriy Blekherman, Gregory G. Smith, Mauricio Velasco** (2018), *"Sharp degree bounds for sum-of-squares certificates on projective curves"* ([arXiv:1605.08330](https://arxiv.org/abs/1605.08330))
 
 ## Package Layout
 

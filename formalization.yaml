@@ -150,6 +150,17 @@ sources:
     relationship: other
     author_endorsement: n/a
     note: "arXiv:1910.00502v2, pp. 2–3. Background on the Motzkin support and the mediated-set criterion. The Lean proof of nonmembership uses a separating functional."
+  - title: "Sharp degree bounds for sum-of-squares certificates on projective curves"
+    authors:
+      - "Grigoriy Blekherman"
+      - "Gregory G. Smith"
+      - "Mauricio Velasco"
+    id: "https://arxiv.org/abs/1605.08330v2"
+    type: paper
+    location: "https://arxiv.org/abs/1605.08330v2"
+    relationship: other
+    author_endorsement: n/a
+    note: "The introduction of arXiv:1605.08330v2 cites Pasechnik for a degree-four multiplier for nonnegative quaternary quartics and records that the quadratic case was open at the time."
 
 related_formalizations: []
 
