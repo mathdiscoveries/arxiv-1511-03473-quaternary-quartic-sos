@@ -192,7 +192,7 @@
     {
       "name": "QuaternaryQuarticSos.S₀",
       "role": "core",
-      "prose_ref": "Equation (3) (Section 2)",
+      "prose_ref": "Equation (4) (Section 2)",
       "note": "S0 = (144/121)X^2Z^4 + (75/44)X^4Z^2 + Y^6 - 3X^2Y^2Z^2."
     },
     {
@@ -404,5 +404,12 @@
       "artifact_ids": []
     }
   ],
-  "sanity_witnesses": []
+  "sanity_witnesses": [],
+  "restriction_sentences": [
+    {
+      "decl": "QuaternaryQuarticSos.exponentPoint",
+      "restriction": "Index type sigma (and in the dependent theorem iota) lies in Lean universe 0 (Type)",
+      "sentence": "Its finite variable and summand index types lie in Lean universe 0."
+    }
+  ]
 }

@@ -114,7 +114,7 @@ class Poly:
 
 u, x, y, z = (Poly.var(i) for i in range(NV))
 
-# The counterexample triple (Definition def:triple).
+# The counterexample triple in equation (2), labelled eq:triple.
 a0 = x**2 + y**2
 b0 = 121 * x**3 - 22 * x**2 * y + 96 * y * z**2
 c0 = (22385 * x**4 + 17908 * x**3 * y + 7139 * x**2 * y**2 -

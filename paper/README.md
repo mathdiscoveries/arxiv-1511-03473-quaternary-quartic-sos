@@ -16,7 +16,7 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-21-v4 of the paper.
+These files belong to the edition 2026-12-28-v5 of the paper.
 
 ## Checksums
 
@@ -24,4 +24,4 @@ These files belong to the edition 2026-12-21-v4 of the paper.
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `7d9d14fb4231d366d1229b683ec6206af329aa916d5bfb889797ec11bdd818ca`; of this copy: `826136b029893804bc9c32e0ddeb21541609b38efef25876c04779139150c783`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `bba83ccf007dc87265a520877e8ce7d0d0ebc72fd409cdf70056b97ff226e6ee`; of this copy: `2a328b124905b8ca0825f9965858098c3ccbce0d68004719d58e181a818e483b`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `5a1c482111249189bb1f8436dac57ba784d62f37e2c164a6a58db6a83aacbf84`; of this copy: `70a0982892794fc10a6b281b07919761cc651e613f31af7606b47065680daa7d`.
