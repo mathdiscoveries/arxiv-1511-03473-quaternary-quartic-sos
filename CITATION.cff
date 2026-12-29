@@ -23,7 +23,9 @@ abstract: >-
   Classical.choice and Quot.sound. In a Rutgers abstract of 10 November
   2026, Pasechnik announced joint work with Nicholas Coleman on a disproof
   for q = a and a rank-two multiplier giving at most five squares.
-  The two results were in preparation. The abstract provides no example
-  or proof to compare with this witness. No priority is claimed.
+  Coleman and Pasechnik (Hexagon 2612.04660v1, posted 20 December 2026)
+  give Coleman's counterexamples in Sections 8.3 and 8.4, citing his
+  unpublished manuscript for the obstructions. Their Theorem 1.1 allows
+  a freely chosen quadratic multiplier. No priority is claimed.
   Generated and checked by AI systems.
   No human mathematician has yet refereed the proof.

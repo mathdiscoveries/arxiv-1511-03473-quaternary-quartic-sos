@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
-  description: "This Lean 4 formalization gives an integer counterexample to the prescribed multiplier q = a in Pasechnik's arXiv:1511.03473v4. The quartic f_0 = a_0 u^2 + 2 b_0 u + c_0 with a_0 = x^2 + y^2 is nonnegative on R^4. A rational moment functional separates the discriminant a_0 c_0 - b_0^2 from sums of squares. A rank-two reduction then rules out a sum of squares for a_0 f_0. The Newton polytope lemma bounds summand supports. Its finite variable and summand index types lie in Lean universe 0. The question of an arbitrary quadratic multiplier lies outside this proof. In a Rutgers abstract of 10 November 2026, Pasechnik announced joint work with Nicholas Coleman on a disproof for q = a and a rank-two multiplier giving at most five squares. Both were in preparation. The abstract gives no example or proof for comparison. We claim no priority. All 9 of 9 compared theorems use only standard axioms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
+  description: "This Lean 4 formalization gives an integer counterexample to the prescribed multiplier q = a in Pasechnik's arXiv:1511.03473v4. The quartic f_0 = a_0 u^2 + 2 b_0 u + c_0 with a_0 = x^2 + y^2 is nonnegative on R^4. A rational moment functional separates the discriminant a_0 c_0 - b_0^2 from sums of squares. A rank-two reduction then rules out a sum of squares for a_0 f_0. The Newton polytope lemma bounds summand supports. Its finite variable and summand index types lie in Lean universe 0. In a November 2026 Rutgers abstract, Pasechnik announced a joint disproof with Coleman. Coleman and Pasechnik (Hexagon 2612.04660v1, posted 20 December 2026) give Coleman's counterexamples in Sections 8.3 and 8.4, citing his unpublished manuscript for the obstructions. Their Theorem 1.1 concerns a freely chosen quadratic multiplier, outside our scope. We claim no priority. All 9 of 9 compared theorems use only standard axioms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -19,9 +19,9 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25407700"
-    type: original-proof
+    type: paper
     location: "https://doi.org/10.5281/zenodo.25407700"
-    relationship: other
+    relationship: formalizes
     author_endorsement: participated
     note: "Archive record and source claim ledger stating all 9 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos."
   - title: "An efficient sum of squares nonnegativity certificate for quaternary quartic"
@@ -32,7 +32,7 @@ sources:
     location: "https://arxiv.org/abs/1511.03473v4"
     relationship: other
     author_endorsement: n/a
-    note: "arXiv:1511.03473v4 (submitted 11 Nov 2015; revised 18 Mar 2026) read in full (`q4.tex`): Abstract and Section 1 pose the conjecture that q = a always suffices (a f in Sigma_{4,6})."
+    note: "arXiv:1511.03473v4 (submitted 11 Nov 2015; revised 18 Mar 2026) read in full (`q4.tex`): Theorem 2 gives nonzero quadratic SOS forms q and q' with q q' f in Sigma_{4,8} for every nonnegative quaternary quartic f. The Abstract and Section 1 pose the prescribed-multiplier conjecture in the real-zero normal form (a f in Sigma_{4,6})."
   - title: "Nonnegativity certificates on real algebraic surfaces"
     authors:
       - "Grigoriy Blekherman"
@@ -55,6 +55,27 @@ sources:
     relationship: other
     author_endorsement: n/a
     note: "Rutgers University Symmetric Functions & Probability Theory Seminar abstract (10 Nov 2026; accessed 15 Dec 2026): earlier public announcement by Pasechnik, joint with Nicholas Coleman, of a disproof of the general prescribed-multiplier q = a assertion and of a rank-two quadratic multiplier giving at most five squares in the unrestricted problem, both in preparation; abstract contains no example or proof."
+  - title: "The cases of Hilbert 17th Problem where a quadratic multiplier suffices"
+    authors:
+      - "Nicholas Coleman"
+      - "Dmitrii V. Pasechnik"
+    id: "https://hexagonmath.org/2612.04660v1"
+    type: paper
+    location: "https://hexagonmath.org/2612.04660v1"
+    relationship: other
+    author_endorsement: n/a
+    note: "Hexagon 2612.04660v1, posted 20 December 2026. Sections 8.3 and 8.4 give Coleman's full-rank example F_9 and rank-two family F_theta for theta > 0. Both prescribed-multiplier obstructions rely on Coleman's unpublished manuscript of 28 October 2026. Theorem 1.1 separately states that every nonnegative quaternary quartic admits a nonzero quadratic SOS multiplier. We do not use these proofs or claim priority."
+  - title: "Sharp degree bounds for sum-of-squares certificates on projective curves"
+    authors:
+      - "Grigoriy Blekherman"
+      - "Gregory G. Smith"
+      - "Mauricio Velasco"
+    id: "https://arxiv.org/abs/1605.08330v2"
+    type: paper
+    location: "https://arxiv.org/abs/1605.08330v2"
+    relationship: other
+    author_endorsement: n/a
+    note: "The introduction of arXiv:1605.08330v2 cites Pasechnik for a degree-four multiplier for nonnegative quaternary quartics and records that the quadratic case was open at the time."
   - title: "Positive Gorenstein ideals"
     authors:
       - "Grigoriy Blekherman"
@@ -63,7 +84,7 @@ sources:
     location: "https://arxiv.org/abs/1203.3775"
     relationship: other
     author_endorsement: n/a
-    note: "Proc. Amer. Math. Soc. 143(1) (2015) 69-86, arXiv:1203.3775; asks whether a quadratic multiplier always suffices for nonnegative quartics (Question and Corollary 2.8); cited as background."
+    note: "Proc. Amer. Math. Soc. 143(1) (2015) 69-86, arXiv:1203.3775; asks whether a quadratic multiplier always suffices for nonnegative quaternary quartics (Question after Corollary 2.8); cited as background."
   - title: "Nonnegative polynomials and sums of squares"
     authors:
       - "Grigoriy Blekherman"
@@ -150,22 +171,11 @@ sources:
     relationship: other
     author_endorsement: n/a
     note: "arXiv:1910.00502v2, pp. 2–3. Background on the Motzkin support and the mediated-set criterion. The Lean proof of nonmembership uses a separating functional."
-  - title: "Sharp degree bounds for sum-of-squares certificates on projective curves"
-    authors:
-      - "Grigoriy Blekherman"
-      - "Gregory G. Smith"
-      - "Mauricio Velasco"
-    id: "https://arxiv.org/abs/1605.08330v2"
-    type: paper
-    location: "https://arxiv.org/abs/1605.08330v2"
-    relationship: other
-    author_endorsement: n/a
-    note: "The introduction of arXiv:1605.08330v2 cites Pasechnik for a degree-four multiplier for nonnegative quaternary quartics and records that the quadratic case was open at the time."
 
 related_formalizations: []
 
 status:
-  scope: "Provides an explicit integer-coefficient counterexample (a_0, b_0, c_0) with a_0 = x^2 + y^2 and pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) proof against the prescribed-multiplier q = a conjecture of Pasechnik (arXiv:1511.03473v4, March 2026); does not address the arbitrary-multiplier question, and notes Pasechnik's earlier 10 Nov 2026 Rutgers seminar announcement (joint with Nicholas Coleman, in preparation, no example or proof in abstract). All 9 compared declarations in Challenge.lean / Solution.lean / comparator.json are proved with zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), zero native_decide, and standard axioms only."
+  scope: "Provides an explicit integer-coefficient counterexample (a_0, b_0, c_0) with a_0 = x^2 + y^2 and pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) proof against the prescribed-multiplier q = a conjecture of Pasechnik (arXiv:1511.03473v4, March 2026); does not address the arbitrary-multiplier question, and credits Coleman for the earlier counterexamples described by Coleman and Pasechnik (Hexagon 2612.04660v1, Sections 8.3 and 8.4). All 9 compared declarations in Challenge.lean / Solution.lean / comparator.json are proved with zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), zero native_decide, and standard axioms only."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]

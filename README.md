@@ -87,25 +87,28 @@ All 9 explicitly listed declarations of `QuaternaryQuarticSos` in `QuaternaryQua
 - **Rank-2 scope and full-rank continuity:** Rank-2 multipliers $a = x^2 + y^2$ lie squarely inside
   the scope of `arXiv:1511.03473v4` (Section 1 uses the Choi–Lam quartic with $a = y^2 + z^2$,
   Section 3.1 lists easy degenerate cases without excluding rank-2 $a$, and Section 4.1 invokes
-  continuity for non-full-rank $a$). Moreover, because $\Sigma_{4,6}$ is closed in
-  $\mathbb{R}[u, x, y, z]_6$, $a_\varepsilon f_{\varepsilon,\delta} \notin \Sigma_{4,6}$ persists
-  for all sufficiently small full-rank positive-definite perturbations
-  $a_\varepsilon = x^2 + y^2 + \varepsilon z^2$ and
-  $f_{\varepsilon,\delta} = a_\varepsilon u^2 + 2 b_0 u + c_0 + \delta(x^4 + y^4 + z^4)$
-  (continuity remark outside Lean).
+  continuity for non-full-rank $a$). For $\varepsilon>0$ the quadratic coefficient
+  $a_\varepsilon=x^2+y^2+\varepsilon z^2$ is positive definite.
+  For $\delta\ge0$ the quartic
+  $f_{\varepsilon,\delta}=f_0+\varepsilon z^2u^2+\delta(x^4+y^4+z^4)$
+  is nonnegative and still vanishes at $(1,0,0,0)$.
+  Since $\Sigma_{4,6}$ is closed and $a_0f_0\notin\Sigma_{4,6}$,
+  $a_\varepsilon f_{\varepsilon,\delta}\notin\Sigma_{4,6}$ whenever
+  both parameters are sufficiently small in these ranges (outside Lean).
 - **Arbitrary-multiplier scope:** This package treats only the prescribed coefficient multiplier
   $q = a$ ($a f \in \Sigma_{4,6}$) via an explicit integer witness. It does not answer
   Blekherman's broader question of whether *some other* nonzero nonnegative quadratic multiplier
-  $q$ always makes $q f \in \Sigma_{4,6}$ (on 10 Nov 2026, Pasechnik announced a rank-two
-  quadratic multiplier giving at most five squares in preparation; see Prior Work below).
+  $q$ always makes $q f \in \Sigma_{4,6}$ (see the separate result of Coleman and
+  Pasechnik under Prior Work).
 
 ## Prior Work
 
 - **D. V. Pasechnik**, *An efficient sum of squares nonnegativity certificate for quaternary quartic*,
   arXiv:1511.03473v4 (submitted 11 Nov 2015; revised 18 Mar 2026) (`https://arxiv.org/abs/1511.03473v4`):
-  proves that two quadratic multipliers always suffice ($q q' f \in \Sigma_{4,8}$) via Hilbert's 1893
-  theorem on $\Delta = ac - b^2$, gives examples where $\Delta \notin \Sigma_{3,6}$ yet $af \in \Sigma_{4,6}$,
-  and conjectures (Abstract and Section 1) that $q = a$ always suffices.
+  Theorem 2 gives nonzero $q,q'\in\Sigma_{4,2}$ with $qq'f\in\Sigma_{4,8}$ for every
+  nonnegative quaternary quartic $f$. In the real-zero normal form, Pasechnik gives
+  examples where $\Delta \notin \Sigma_{3,6}$ yet $af \in \Sigma_{4,6}$ and conjectures
+  (Abstract and Section 1) that $q=a$ always suffices.
 - **D. V. Pasechnik**, *Sharp degree bounds for SOS nonnegativity certificates for 4-ary 4-ics*,
   Rutgers University Symmetric Functions & Probability Theory Seminar abstract (10 Nov 2026; accessed 15 Dec 2026) (`https://math.rutgers.edu/subscribe-to-events/eventdetail/23618/-/sharp-degree-bounds-for-sos-nonnegativity-certificates-for-4-ary-4-ics`):
   earlier public announcement by Pasechnik, joint with Nicholas Coleman, of a disproof of the
@@ -115,6 +118,14 @@ All 9 explicitly listed declarations of `QuaternaryQuarticSos` in `QuaternaryQua
   with our witness; this archive makes no claim of priority, independence-with-precedence, or
   disjoint examples.
 
+- **N. Coleman and D. V. Pasechnik**, *The cases of Hilbert 17th Problem where a quadratic multiplier suffices*,
+  [Hexagon 2612.04660v1](https://hexagonmath.org/2612.04660v1), posted 20 December 2026.
+  Sections 8.3 and 8.4 give Coleman's full-rank example $F_9$ and rank-two family
+  $F_\theta$ for $\theta>0$. Both obstructions to $q=a$ rely on Coleman's unpublished
+  manuscript of 28 October 2026. Their Theorem 1.1 separately states that every
+  nonnegative quaternary quartic admits a nonzero quadratic SOS multiplier, which
+  may be freely chosen. Our proof uses neither result and makes no claim of priority.
+
 Additional background references (companion archive:
 https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos):
 
@@ -122,9 +133,13 @@ https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos):
   algebraic surfaces*, arXiv:2409.08834 (2024) (`https://arxiv.org/abs/2409.08834`): develops
   geometric tools for transferring SOS nonnegativity certificates and degree bounds on real
   algebraic surfaces (cited in Pasechnik v4).
+- **G. Blekherman, G. G. Smith and M. Velasco**, *Sharp degree bounds for sum-of-squares
+  certificates on projective curves*, [arXiv:1605.08330v2](https://arxiv.org/abs/1605.08330v2).
+  The introduction cites Pasechnik for the degree-four bound for nonnegative quaternary
+  quartics and records that the quadratic case was open at the time.
 - **G. Blekherman**, *Positive Gorenstein ideals*, Proc. Amer. Math. Soc. 143(1) (2015) 69-86,
   arXiv:1203.3775 (`https://arxiv.org/abs/1203.3775`): asks whether a quadratic multiplier always
-  suffices for nonnegative quartics in the smallest case (Question and Corollary 2.8).
+  suffices for nonnegative quaternary quartics (Question after Corollary 2.8).
 - **G. Blekherman**, *Nonnegative polynomials and sums of squares*, J. Amer. Math. Soc. 25(3)
   (2012) 617-635, arXiv:1010.3465 (`https://arxiv.org/abs/1010.3465`): background on the gap
   between nonnegative forms and sums of squares in the smallest cases.
@@ -166,7 +181,14 @@ https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos):
 
 Companion page and verification archive:
 <https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos>
-- **Grigoriy Blekherman, Gregory G. Smith, Mauricio Velasco** (2018), *"Sharp degree bounds for sum-of-squares certificates on projective curves"* ([arXiv:1605.08330](https://arxiv.org/abs/1605.08330))
+
+## Correction to the literature search record
+
+The 14 December 2026 search log incorrectly credits Choi, Lam and Reznick
+in the Candidates row `core:304430661`. For *Notes on some positive semidefinite forms*
+(1983), [CORE record 304430661](https://core.ac.uk/works/304430661) lists
+**신경희** as the sole author and **이화여자대학교 대학원** as the institution.
+The responses of 14 and 28 December 2026 agree on both fields.
 
 ## Package Layout
 
@@ -183,9 +205,9 @@ Companion page and verification archive:
   (including `choi_lam_af_sos_sanity`, concrete evaluations of `a₀`, `b₀`, `c₀`, `S₀`, and `f₀`,
   a concrete SOS-premise witness for `rank2_reduction`, and a domain-inhabitation check for
   `counterexample_S0_nonneg`). The Newton checks include a nonempty support, coordinate
-  evaluations, a test of doubling and a cancellation example. The third
-  witness tests the support hypothesis of the Newton lemma on a nonzero
-  term. The file header lists only the first two witnesses.
+  evaluations, a test of doubling and a cancellation example. The witness for
+  `newton_support_of_squares` tests the support hypothesis on a nonzero term. The three witness declarations are `rank2_reduction_nonvacuous`,
+  `counterexample_S0_nonneg_nonvacuous` and `newton_support_of_squares_nonvacuous`.
 - `QuaternaryQuarticSos/Verify.lean`: `#print axioms` audit for all 9 explicitly listed compared theorems.
 - `formalization.yaml`, `CITATION.cff`, `.zenodo.json`: package and archival metadata.
 
@@ -199,4 +221,4 @@ lake build QuaternaryQuarticSos Challenge Solution QuaternaryQuarticSos.Sanity Q
 To compare `Challenge` and `Solution` with the external Palomar `comparator` binary, run
 `comparator comparator.json` in this directory.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from the audited source file to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, and `source_sha256` is the digest of the source file before reader-copy edits. A Lean file whose comments changed after an earlier audit, with its Lean code unchanged, also carries its digest at that audit. `per_file_sha256` in `receipt.json` lists only Lean files, as shipped; for the other files named in `READER_CHECKSUMS.json`, that list is the source.
