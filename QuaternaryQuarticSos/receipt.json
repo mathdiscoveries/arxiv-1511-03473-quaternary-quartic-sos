@@ -135,9 +135,10 @@
       "QuaternaryQuarticSos.exponentPoint (QuaternaryQuarticSos.Defs)"
     ],
     "custom_definition_count": 21,
-    "spec_comparator_checked": 16,
+    "spec_comparator_checked": 30,
     "spec_comparator_theorems_checked": 9,
-    "spec_comparator_definitions_checked": 7,
+    "spec_comparator_definitions_checked": 21,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -721,20 +722,20 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "QuaternaryQuarticSos/Sanity.lean",
   "source_files": 6,
-  "sources_sha256": "7748e326f6194184a726136822068a27540da8380f391e2c177d3f5928831c2f",
+  "sources_sha256": "ceef294fe7d0bb00a2ccf9753a72900ffb5e80e9cf076c2a9684d520046f8c4e",
   "per_file_sha256": {
     "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
     "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
-    "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+    "QuaternaryQuarticSos/Defs.lean": "b8e9c40b3da03be379686fda265b18373cd7222119f2a0927ec745302a5c36f9",
     "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e",
-    "QuaternaryQuarticSos/Sanity.lean": "3d4769c76a2708511e2f37dbce61688594284861d9044f4bc7d27cee184c284e",
+    "QuaternaryQuarticSos/Sanity.lean": "ea99cc1ae1701bacf13c7ae30db51e071b8d2bd96419a0b89c82c8638ed7118c",
     "QuaternaryQuarticSos/Verify.lean": "553c2476f2c616cbfd752679c29e347dd852c82c129220b9cbf6ae7dd6fea247"
   },
   "inputs_sha256": {
     "QuaternaryQuarticSos/Verify.lean": "553c2476f2c616cbfd752679c29e347dd852c82c129220b9cbf6ae7dd6fea247",
     "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
     "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
-    "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+    "QuaternaryQuarticSos/Defs.lean": "b8e9c40b3da03be379686fda265b18373cd7222119f2a0927ec745302a5c36f9",
     "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "13935de9d036d2baf99f058f86500fc05f94f9e5800a213c6e3f8b57b88c3788"
@@ -999,7 +1000,6 @@
     "negative_tests": 10,
     "errors": []
   },
-  "axioms_out": "QuaternaryQuarticSos/axioms.out",
   "reader_copy_rewrites": {
     "lake-manifest.json": {
       "source_sha256": "60fc603f17442e55b6a08b1f31e7b8ecd767dcb5fd95b6d20de67357910733d4",

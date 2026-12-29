@@ -18,7 +18,8 @@ abstract: >-
   squares in R[u, x, y, z]. A rational moment functional and a rank-two
   reduction certify the obstruction for an explicit integer example.
   A separate theorem places the exponents of the summands in half the
-  Newton polytope of a sum of squares. Solution.lean exposes all 9 of 9
+  Newton polytope of a sum of squares. The finite variable and summand
+  index types lie in Lean universe 0. Solution.lean exposes all 9 of 9
   compared theorems. The proofs use only the standard axioms propext,
   Classical.choice and Quot.sound. In a Rutgers abstract of 10 November
   2026, Pasechnik announced joint work with Nicholas Coleman on a disproof

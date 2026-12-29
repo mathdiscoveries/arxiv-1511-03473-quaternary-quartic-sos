@@ -30,7 +30,7 @@ noncomputable def embed3 :
     MvPolynomial (Fin 3) ℝ →ₐ[ℝ] MvPolynomial (Fin 4) ℝ :=
   MvPolynomial.rename Fin.succ
 
-/-- A real multivariate polynomial is a finite sum of squares of polynomials. -/
+/-- `IsSumOfSquares P` means that `P` is a finite sum of squares of real polynomials. -/
 def IsSumOfSquares {n : ℕ} (P : MvPolynomial (Fin n) ℝ) : Prop :=
   ∃ (m : ℕ) (g : Fin m → MvPolynomial (Fin n) ℝ), P = ∑ i : Fin m, (g i) ^ 2
 

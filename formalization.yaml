@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.25407700"
     relationship: formalizes
     author_endorsement: participated
-    note: "Archive record and source claim ledger stating all 9 compared Lean 4 theorems, proved with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos."
+    note: "The 9 compared theorems formalize the companion paper’s Theorem 1 (`not_quaternary_quartic_single_multiplier_sos`), Proposition 5 (`counterexample_homogeneous_and_nonneg`), Proposition 8 (`counterexample_disc_not_sos`), Theorem 9 (`rank2_reduction`), Proposition 10 (`counterexample_af_not_sos`), Lemma 7 (`counterexample_S0_not_sos`), Lemma 3 (`counterexample_disc_change_of_vars`), Lemma 4 (`counterexample_S0_nonneg`) and Lemma 6 (`newton_support_of_squares`). The Lean library proves them with standard axioms only, zero sorry in Solution.lean and the library (outside Challenge.lean's 9 intentional Comparator placeholders), and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos."
   - title: "An efficient sum of squares nonnegativity certificate for quaternary quartic"
     authors:
       - "Dmitrii V. Pasechnik"
@@ -62,9 +62,9 @@ sources:
     id: "https://hexagonmath.org/2612.04660v1"
     type: paper
     location: "https://hexagonmath.org/2612.04660v1"
-    relationship: other
+    relationship: independently-proves
     author_endorsement: n/a
-    note: "Hexagon 2612.04660v1, posted 20 December 2026. Sections 8.3 and 8.4 give Coleman's full-rank example F_9 and rank-two family F_theta for theta > 0. Both prescribed-multiplier obstructions rely on Coleman's unpublished manuscript of 28 October 2026. Theorem 1.1 separately states that every nonnegative quaternary quartic admits a nonzero quadratic SOS multiplier. We do not use these proofs or claim priority."
+    note: "Hexagon 2612.04660v1, posted 20 December 2026. Sections 8.3 and 8.4 give Coleman's full-rank example F_9 and rank-two family F_theta for theta > 0. Both prescribed-multiplier obstructions rely on Coleman's unpublished manuscript of 28 October 2026. Using our integer example, `not_quaternary_quartic_single_multiplier_sos` independently proves the failure of the prescribed multiplier q = a. Theorem 1.1, outside the scope of this formalization, states that every nonnegative quaternary quartic admits a nonzero quadratic SOS multiplier. We do not use these proofs or claim priority."
   - title: "Sharp degree bounds for sum-of-squares certificates on projective curves"
     authors:
       - "Grigoriy Blekherman"
@@ -128,9 +128,18 @@ sources:
     id: "https://doi.org/10.1215/S0012-7094-78-04519-2"
     type: paper
     location: "https://doi.org/10.1215/S0012-7094-78-04519-2"
-    relationship: other
+    relationship: adapts
     author_endorsement: n/a
-    note: "Duke Math. J. 45 (1978), no. 2, 363-374. The Newton polytope bound for summands of a sum of squares is Theorem 1 as cited by P. A. Parrilo, MIT 6.972, Lecture 10 (14 March 2006), section 4.2, Theorem 7, p. 10-4 (https://ocw.mit.edu/courses/6-972-algebraic-techniques-and-semidefinite-optimization-spring-2006/a4337243b7dfbd98173565dfca7d6ce9_lecture_10.pdf#page=4). We checked that passage and the journal metadata. The 1978 article itself remains unread. Newton.lean proves the bound directly."
+    note: "Duke Math. J. 45 (1978), no. 2, 363-374. `newton_support_of_squares` proves Reznick's Newton polytope support bound (Theorem 1, as quoted in Pablo A. Parrilo, Theorem 7, MIT 6.972, Lecture 10, §4.2, p. 10-4). We checked that passage and the journal metadata. The original 1978 article was not read."
+  - title: "MIT 6.972: Algebraic Techniques and Semidefinite Optimization, Lecture 10"
+    authors:
+      - "Pablo A. Parrilo"
+    id: "https://ocw.mit.edu/courses/6-972-algebraic-techniques-and-semidefinite-optimization-spring-2006/a4337243b7dfbd98173565dfca7d6ce9_lecture_10.pdf#page=4"
+    type: other
+    location: "https://ocw.mit.edu/courses/6-972-algebraic-techniques-and-semidefinite-optimization-spring-2006/a4337243b7dfbd98173565dfca7d6ce9_lecture_10.pdf#page=4"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Lecture 10 (14 March 2006), §4.2, Theorem 7, p. 10-4, credits the Newton polytope support bound to Reznick (1978), Theorem 1. The companion paper uses the bound in its support argument. In `QuaternaryQuarticSos/Newton.lean`, `newton_support_of_squares` proves the bound directly."
   - title: "On the absence of uniform denominators in Hilbert's 17th problem"
     authors:
       - "Bruce Reznick"
@@ -185,7 +194,7 @@ automation:
     - method: agent
       framework: "AI systems"
       models: []
-      tool_setup: "AI systems constructed the counterexample, the moment functional and the rank-two reduction. The original formalization covers these results. A second contribution formalizes the Newton polytope lemma in QuaternaryQuarticSos/Newton.lean and extends the specification and tests. The Lean kernel checked the proofs with Lean 4 and Mathlib v4.35.0. The human maintainer operated the workflow and curated the repository. The private records identify the models. Specific AI model names and versions are omitted from the reader export."
+      tool_setup: "AI systems constructed the counterexample, the moment functional and the rank-two reduction. The original formalization covers these results. A second contribution formalizes the Newton polytope lemma in QuaternaryQuarticSos/Newton.lean and extends the specification and tests. The Lean kernel checked the proofs with Lean 4 and Mathlib v4.35.0. The human maintainer operated the workflow and curated the repository. The private records identify the models. The models field lists the model identifiers for this work."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -193,7 +202,7 @@ automation:
     - method: agent
       framework: "AI systems (statement-fidelity audit)"
       models: []
-      tool_setup: "The checking systems translated the frozen Lean statements into English and compared them against the mathematical claims. The reader export includes the claim comparisons in QuaternaryQuarticSos/fidelity.json. Model identities and session details are omitted from that export."
+      tool_setup: "The checking systems translated the frozen Lean statements into English and compared them against the mathematical claims. The reader export includes the claim comparisons in QuaternaryQuarticSos/fidelity.json. Session details are omitted from that export."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -230,4 +239,4 @@ alignment:
     - name: "counterexample_S0_nonneg"
       informal: "For all real (X, Y, Z), S_0(X, Y, Z) >= 0, with equality S_0(X, Y, Z) = 0 if and only if Y = 0 and X * Z = 0."
     - name: "newton_support_of_squares"
-      informal: "For every finite family of real polynomials in finitely many variables, twice any exponent in a summand's support lies in the convex hull of the support of the sum of their squares."
+      informal: "For every finite family of real polynomials in finitely many variables, twice any exponent in a summand's support lies in the convex hull of the support of the sum of their squares. The finite variable and summand index types lie in Lean universe 0."

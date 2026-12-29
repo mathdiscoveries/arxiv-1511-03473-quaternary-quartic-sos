@@ -17,7 +17,8 @@ import Mathlib.Tactic.Ring
 Affirmative and negative unit tests for all seven domain definitions in `Challenge.lean`
 (`embed3`, `IsSumOfSquares`, `a₀`, `b₀`, `c₀`, `S₀`, `exponentPoint`), including the Choi–Lam quaternary quartic
 sanity check from the source target and canonical hypothesis-satisfiability witnesses for every
-binder-bearing compared theorem (`rank2_reduction`, `counterexample_S0_nonneg`).
+binder-bearing compared theorem (`rank2_reduction`, `counterexample_S0_nonneg`,
+`newton_support_of_squares`).
 -/
 
 @[expose] public section

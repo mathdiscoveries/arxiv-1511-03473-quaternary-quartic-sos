@@ -4,25 +4,77 @@
   "files": [
     {
       "path": "CITATION.cff",
-      "source_sha256": "2795dcf73480337e4a8838734d82943daa8561789f3cb86e3249303d0046717d",
-      "source_lines": 30,
-      "reader_sha256": "dfb9b444aaccf1be531f256dc694048ddf2dd162ae5dd3d4bf3e7969b831f4c8",
-      "reader_lines": 31,
+      "source_sha256": "c3d4103898e4ca1d36b6822e5750528dc0d655c05b447fd6c5e64e9e0dc9f7f9",
+      "source_lines": 31,
+      "reader_sha256": "5849a6ae1d2f6e50e0a5045dbcd0410a5540cc4bc9dca873fffcce5340b9f12f",
+      "reader_lines": 32,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "QuaternaryQuarticSos/Defs.lean",
+      "source_sha256": "b8e9c40b3da03be379686fda265b18373cd7222119f2a0927ec745302a5c36f9",
+      "source_lines": 65,
+      "reader_sha256": "b8e9c40b3da03be379686fda265b18373cd7222119f2a0927ec745302a5c36f9",
+      "reader_lines": 65,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+      "dossier_code_sha256": "a1a6f21e83e0c0af6437fa1ce61b21465d56ac17b63b0643ce449d2c48ef02fd",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "QuaternaryQuarticSos/fidelity.json",
-      "source_sha256": "87aa3247197ce15b1cd05cbf287cf2fb16838481c956d30c5bea728763d56e40",
-      "source_lines": 315,
-      "reader_sha256": "6e9b1143c2d9f7462640eb8d13b5135bddf8be6ba8b64f6285ed21f996ae14fc",
-      "reader_lines": 255,
+      "source_sha256": "124a847d07b280c186a5e867977c84ad6b73fd5ddffdc21bffe9c511b91fe1bf",
+      "source_lines": 233,
+      "reader_sha256": "c13da22ea709ae2ccd028c074ac13877e740686bdb8179c2fcc2a7e2aa135766",
+      "reader_lines": 215,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "QuaternaryQuarticSos/receipt.json",
-      "source_sha256": "e9fdb6f917c1bf8d7e624ca3dd0576f514de8c31d20dc62c75b576a2ef56efb0",
-      "source_lines": 1168,
-      "reader_sha256": "9ce0340d07eff1583af8643f731e05a65afdb96a8d6436d982b78bc6e48f290c",
+      "source_sha256": "79afc0da94fbd1c9d683281b10a141c2472fd707966c3d30973ccc9ff8e898f8",
+      "source_lines": 1197,
+      "reader_sha256": "914f61c6151b33812fec2bb9415dd270331dc08edf82b510bb9253b3cf476a72",
       "reader_lines": 1010,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
@@ -53,10 +105,10 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "060f4729c98beea3a9d526825c8ec7cf1d4fcfea82a508f9965d55b1f6138fe5",
-      "source_lines": 233,
-      "reader_sha256": "d49bbd7a635212200b0cde82c9c10dc25bea42ae20d821f5b7a06bf18254e2dc",
-      "reader_lines": 233,
+      "source_sha256": "2ad91834274595155c48d57cc7ccc5dd24d33eada89f07bf764edf47ade150af",
+      "source_lines": 242,
+      "reader_sha256": "ed0556717f37fc236b99374fdab2bd6904f7554951fac4c5a1898dd8822dd873",
+      "reader_lines": 242,
       "summary": "standalone reader metadata export"
     },
     {
