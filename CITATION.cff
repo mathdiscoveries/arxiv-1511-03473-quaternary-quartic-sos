@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it as below."
-title: "QuaternaryQuarticSos: An Explicit Counterexample to the Prescribed Multiplier q = a (arXiv:1511.03473v4)"
+title: "Explicit counterexample and Lean proof for q = a on quaternary quartics"
 type: software
 authors:
   - family-names: Hughes

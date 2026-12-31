@@ -1,4 +1,4 @@
-# Explicit Integer Counterexample and Lean 4 Proof for the Multiplier $q = a$ on Quaternary Quartics (`QuaternaryQuarticSos`)
+# Explicit counterexample and Lean proof for q = a on quaternary quartics
 
 Pure-kernel Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) formalization giving an explicit integer-coefficient witness against Dmitrii V. Pasechnik's
 $q = a$ conjecture in *An efficient sum of squares nonnegativity certificate for quaternary quartic*,

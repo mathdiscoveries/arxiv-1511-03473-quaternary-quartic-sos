@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
+  name: "Explicit counterexample and Lean proof for q = a on quaternary quartics"
   description: "This Lean 4 formalization gives an integer counterexample to the prescribed multiplier q = a in Pasechnik's arXiv:1511.03473v4. The quartic f_0 = a_0 u^2 + 2 b_0 u + c_0 with a_0 = x^2 + y^2 is nonnegative on R^4. A rational moment functional separates the discriminant a_0 c_0 - b_0^2 from sums of squares. A rank-two reduction then rules out a sum of squares for a_0 f_0. The Newton polytope lemma bounds summand supports. Its finite variable and summand index types lie in Lean universe 0. In a November 2026 Rutgers abstract, Pasechnik announced a joint disproof with Coleman. Coleman and Pasechnik (Hexagon 2612.04660v1, posted 20 December 2026) give Coleman's counterexamples in Sections 8.3 and 8.4, citing his unpublished manuscript for the obstructions. Their Theorem 1.1 concerns a freely chosen quadratic multiplier, outside our scope. We claim no priority. All 9 of 9 compared theorems use only standard axioms. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1511-03473-quaternary-quartic-sos"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["14P10", "11E25", "90C22"]
 
 sources:
-  - title: "Explicit Integer Counterexample and Lean 4 Proof for the Multiplier q = a on Quaternary Quartics (arXiv:1511.03473v4)"
+  - title: "Explicit counterexample and Lean proof for q = a on quaternary quartics"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25407700"
