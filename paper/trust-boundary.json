@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "An Explicit Integer Counterexample and Lean 4 Proof for the Prescribed Multiplier q = a on Quaternary Quartics",
+  "paper_title": "Explicit counterexample and Lean proof for q = a on quaternary quartics",
   "human_referee_status": "unrefereed",
   "lean": {
     "enabled": true,
@@ -16,7 +16,7 @@
     "closure_hashes": {
       "QuaternaryQuarticSos.lean": "026f2379697eb0354762150bde03a788ece15c8fd759a279a1d76ff6d847325b",
       "QuaternaryQuarticSos/Basic.lean": "e5fed472acb707f903ad0efa678837c6845e248687becd01f84c87d7578f3647",
-      "QuaternaryQuarticSos/Defs.lean": "fc22d357685e4e09b711a31667bbb6fe8170713e3a7abe9614ed7208f1b1c2e9",
+      "QuaternaryQuarticSos/Defs.lean": "b8e9c40b3da03be379686fda265b18373cd7222119f2a0927ec745302a5c36f9",
       "QuaternaryQuarticSos/Newton.lean": "964d64b11a1cbd27220f311faa0194e6c53a2c7b2252d55367edf6e6af766e5e"
     },
     "config_hashes": {
